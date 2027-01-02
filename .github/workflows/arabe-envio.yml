@@ -1,0 +1,264 @@
+# Sends the Arabic translation to the original project, one pull request at a time. The script, the texts and the state are
+# in the branch «arabe-envio». It does nothing until the secret ARABE_ENVIO exists; deleting the secret turns it off.
+name: إرسال التعريب العربي
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      orden:
+        description: ماذا تفعل الأداة
+        type: choice
+        default: فحص الآن
+        options:
+          - فحص الآن
+          - تجربة دون نشر
+          - متابعة بعد توقف
+          - متابعة بدفعات صغيرة
+
+concurrency:
+  group: arabe-envio
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  mirar:
+    if: github.repository == 'abdullahsaad27/puertobravo'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    outputs:
+      seguir: ${{ steps.preparar.outputs.hay == 'si' && 'si' || 'no' }}
+      modo: ${{ steps.que.outputs.modo }}
+      rama: ${{ steps.decidir.outputs.rama }}
+      sha: ${{ steps.original.outputs.sha }}
+      prueba: ${{ steps.que.outputs.prueba }}
+    env:
+      LECTURA: ${{ github.token }}
+      ORDEN: ${{ inputs.orden }}
+      HAY_LLAVE: ${{ secrets.ARABE_ENVIO != '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: arabe-envio
+          path: envio
+
+      - name: هل الأداة مشغّلة؟
+        id: si
+        run: |
+          if [ "$ORDEN" = "تجربة دون نشر" ]; then
+            echo "prueba=si" >> "$GITHUB_OUTPUT"; echo "viva=no" >> "$GITHUB_OUTPUT"
+            echo "تجربة: لا يُنشر شيء." | tee -a "$GITHUB_STEP_SUMMARY"
+          elif [ "$HAY_LLAVE" = "true" ]; then
+            echo "prueba=no" >> "$GITHUB_OUTPUT"; echo "viva=si" >> "$GITHUB_OUTPUT"
+          else
+            echo "prueba=no" >> "$GITHUB_OUTPUT"; echo "viva=no" >> "$GITHUB_OUTPUT"
+            echo "الأداة مطفأة: لا مفتاح باسم ARABE_ENVIO." | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: ما الخطوة التالية؟
+        id: decidir
+        if: steps.si.outputs.viva == 'si'
+        run: |
+          case "$ORDEN" in
+            "متابعة بعد توقف") python3 envio/envio.py decidir --seguir ;;
+            "متابعة بدفعات صغيرة") python3 envio/envio.py decidir --pequenas ;;
+            *) python3 envio/envio.py decidir ;;
+          esac
+
+      - name: فحص المفتاح
+        id: llave
+        if: steps.si.outputs.viva == 'si' && steps.decidir.outputs.accion != 'parar'
+        continue-on-error: true
+        env:
+          LLAVE: ${{ secrets.ARABE_ENVIO }}
+        run: python3 envio/envio.py llave
+
+      - name: ماذا يُجهَّز
+        id: que
+        env:
+          PRUEBA: ${{ steps.si.outputs.prueba }}
+          ACCION: ${{ steps.decidir.outputs.accion }}
+          MODO: ${{ steps.decidir.outputs.modo }}
+          LLAVE_BIEN: ${{ steps.llave.outcome }}
+        run: |
+          echo "prueba=$PRUEBA" >> "$GITHUB_OUTPUT"
+          if [ "$PRUEBA" = "si" ]; then
+            echo "modo=grande" >> "$GITHUB_OUTPUT"; echo "va=si" >> "$GITHUB_OUTPUT"
+          elif [ "$ACCION" = "abrir" ] && [ "$LLAVE_BIEN" = "success" ]; then
+            echo "modo=$MODO" >> "$GITHUB_OUTPUT"; echo "va=si" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.que.outputs.va == 'si'
+        with:
+          repository: hxebolax/PuertoBravo
+          ref: main
+          path: original
+          persist-credentials: false
+          sparse-checkout: |
+            /traduccion/origen.json
+            /traduccion/ar/
+          sparse-checkout-cone-mode: false
+
+      - name: أحدث نسخة من المشروع
+        id: original
+        if: steps.que.outputs.va == 'si'
+        run: echo "sha=$(git -C original rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: في التجربة، الدفعة الثانية كأنها دُمجت
+        if: steps.que.outputs.prueba == 'si'
+        run: |
+          mkdir -p extra
+          f=traduccion/ar/hechos/lote_02_menus_e_historia.json
+          if [ ! -e "original/$f" ]; then
+            git -C envio fetch -q --depth 1 origin traduccion-arabe-2
+            git -C envio show "FETCH_HEAD:$f" > extra/lote_02_menus_e_historia.json
+            cp extra/* "original/$(dirname "$f")/"
+          fi
+
+      - name: تجهيز الدفعة
+        id: preparar
+        if: steps.que.outputs.va == 'si'
+        continue-on-error: true
+        env:
+          MODO: ${{ steps.que.outputs.modo }}
+          NUMERO: ${{ steps.decidir.outputs.numero || 0 }}
+        run: |
+          python3 envio/envio.py preparar original lote "$MODO" "$NUMERO"
+          if [ -d extra ]; then cp -r extra lote/extra; fi
+
+      - uses: actions/upload-artifact@v4
+        if: steps.preparar.outputs.hay == 'si'
+        with:
+          name: lote
+          path: lote
+          retention-days: 5
+
+      - name: حفظ الحالة
+        if: steps.si.outputs.viva == 'si'
+        env:
+          CAMBIO: ${{ steps.decidir.outputs.cambio }}
+          PARADA: ${{ steps.llave.outputs.parada || steps.preparar.outputs.parada }}
+          FALLO: ${{ steps.llave.outcome == 'failure' || steps.preparar.outcome == 'failure' }}
+          YA_PARADA: ${{ steps.decidir.outputs.parada }}
+          RAMA: ${{ steps.decidir.outputs.rama || 'llave' }}
+        run: |
+          if [ "$FALLO" = "true" ]; then python3 envio/envio.py anotar "$PARADA" "$RAMA"; fi
+          if [ "$FALLO" = "true" ] || [ "$CAMBIO" = "si" ]; then
+            cd envio
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add estado.json
+            git diff --cached --quiet || { git commit -q -m "الحالة"; git push -q origin HEAD:arabe-envio; }
+          fi
+          # A failed run is what makes GitHub write to the owner of the fork: once for each stop
+          if [ "$FALLO" = "true" ] || [ -n "$YA_PARADA" ]; then exit 1; fi
+
+      - name: في التجربة، الفشل فشل
+        if: steps.que.outputs.prueba == 'si' && steps.preparar.outcome == 'failure'
+        run: exit 1
+
+  comprobar:
+    needs: mirar
+    if: needs.mirar.outputs.seguir == 'si'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    outputs:
+      parada: ${{ steps.comprobar.outputs.parada }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: arabe-envio
+          path: envio
+          persist-credentials: false
+
+      # The code of the original project runs only in this job, which has no key and can write nothing
+      - uses: actions/checkout@v4
+        with:
+          repository: hxebolax/PuertoBravo
+          ref: ${{ needs.mirar.outputs.sha }}
+          path: original
+          persist-credentials: false
+          sparse-checkout: |
+            /traduccion/origen.json
+            /traduccion/ar/
+            /herramientas/i18n/
+          sparse-checkout-cone-mode: false
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: lote
+          path: lote
+
+      - name: فحص المشروع
+        id: comprobar
+        run: python3 envio/envio.py comprobar original lote
+
+  abrir:
+    needs: [mirar, comprobar]
+    if: needs.mirar.outputs.prueba != 'si'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    outputs:
+      parada: ${{ steps.abrir.outputs.parada }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: arabe-envio
+          path: envio
+          persist-credentials: false
+
+      - uses: actions/checkout@v4
+        with:
+          ref: arabe-base
+          path: fork
+          sparse-checkout: |
+            /traduccion/ar/
+          sparse-checkout-cone-mode: false
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: lote
+          path: lote
+
+      - name: فتح الطلب
+        id: abrir
+        env:
+          LECTURA: ${{ github.token }}
+          LLAVE: ${{ secrets.ARABE_ENVIO }}
+          RAMA: ${{ needs.mirar.outputs.rama }}
+        run: python3 envio/envio.py abrir fork lote "$RAMA"
+
+  anotar:
+    needs: [mirar, comprobar, abrir]
+    if: always() && needs.mirar.outputs.prueba != 'si' && (needs.comprobar.result == 'failure' || needs.abrir.result == 'failure')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: arabe-envio
+          path: envio
+
+      - name: حفظ سبب التوقف
+        env:
+          PARADA: ${{ needs.comprobar.outputs.parada || needs.abrir.outputs.parada }}
+          RAMA: ${{ needs.mirar.outputs.rama }}
+        run: |
+          python3 envio/envio.py anotar "$PARADA" "$RAMA"
+          cd envio
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add estado.json
+          git commit -q -m "الحالة"
+          git push -q origin HEAD:arabe-envio
