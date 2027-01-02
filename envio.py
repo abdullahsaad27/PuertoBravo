@@ -254,9 +254,10 @@ def abrir(fork, salida, rama):
             f"{info['titulo']} ({info['textos']} textos)\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>", cwd=fork)
     git("push", "-q", "origin", f"HEAD:refs/heads/{rama}", cwd=fork)
     base, _ = pedir(f"/repos/{ORIGINAL}")
+    # maintainer_can_modify stays off: in a fork with workflows it would also let others reach the fork's secrets
     try:
         d, _ = pedir(f"/repos/{ORIGINAL}/pulls", llave=os.environ["LLAVE"],
-                     datos={"title": info["titulo"], "body": info["cuerpo"], "head": f"{USUARIO}:{rama}", "base": base["default_branch"], "maintainer_can_modify": True})
+                     datos={"title": info["titulo"], "body": info["cuerpo"], "head": f"{USUARIO}:{rama}", "base": base["default_branch"], "maintainer_can_modify": False})
     except urllib.error.HTTPError as e:
         raise Parada(f"لم يقبل GitHub فتح الطلب: الرمز {e.code}.") from None
     return f"فُتح الطلب {d['number']}: {d['html_url']}"

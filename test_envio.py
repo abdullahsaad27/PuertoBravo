@@ -250,6 +250,7 @@ class Lote(Base):
         self.orden("abrir", self.fork, self.sal, "traduccion-arabe-3"); self.assertEqual(self.rc, 0)
         (ruta, d, quien), = self.g.escritas
         self.assertEqual((ruta, d["head"], d["base"], quien), (UP + "/pulls", "abdullahsaad27:traduccion-arabe-3", "main", "Bearer buena"))
+        self.assertIs(d["maintainer_can_modify"], False)
         arch = subprocess.run(["git", "diff", "--name-status", "arabe-base", "traduccion-arabe-3"], cwd=self.remoto, capture_output=True, text=True).stdout.split("\n")[:-1]
         self.assertEqual(arch, [f"A\t{envio.HECHOS}/lote_03_0{k}.json" for k in (1, 2, 3)])
         self.orden("abrir", self.fork, self.sal, "traduccion-arabe-3")
