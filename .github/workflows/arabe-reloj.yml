@@ -1,0 +1,43 @@
+# The clock of the Arabic translation tool. GitHub did not start the schedule of arabe-envio.yml in this fork, so each check
+# starts this one, which waits in the environment «arabe-espera» (its wait timer uses no machine) and starts the next check.
+# It stops by itself when the tool stops or has sent everything. To stop it by hand, cancel the run that is waiting.
+name: ساعة إرسال التعريب
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: arabe-reloj
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  esperar:
+    if: github.repository == 'abdullahsaad27/puertobravo'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: arabe-espera
+    permissions:
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      # Without the wait timer the two workflows would start each other without end
+      - name: هل انتظرت الساعة فعلًا؟
+        run: |
+          nacio=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .run_started_at)
+          pasados=$(( ($(date +%s) - $(date -d "$nacio" +%s)) / 60 ))
+          echo "انتظرت $pasados دقيقة." | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ "$pasados" -lt 10 ]; then
+            echo "لا انتظار في البيئة arabe-espera: تتوقف الساعة." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+
+      - name: بدء الفحص التالي
+        run: |
+          for i in 1 2 3 4 5; do
+            gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/arabe-envio.yml/dispatches" -f ref=main -f 'inputs[orden]=فحص الآن' && exit 0
+            sleep 20
+          done
+          exit 1

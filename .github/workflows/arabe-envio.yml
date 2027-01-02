@@ -36,6 +36,7 @@ jobs:
       rama: ${{ steps.decidir.outputs.rama }}
       sha: ${{ steps.original.outputs.sha }}
       prueba: ${{ steps.que.outputs.prueba }}
+      sigue: ${{ steps.sigue.outputs.sigue }}
     env:
       LECTURA: ${{ github.token }}
       ORDEN: ${{ inputs.orden }}
@@ -141,6 +142,22 @@ jobs:
           name: lote
           path: lote
           retention-days: 5
+
+      # The clock goes on while there is something to wait for: not after a stop, nor when everything has been sent
+      - name: هل تستمر الساعة؟
+        id: sigue
+        if: always() && steps.si.outputs.viva == 'si'
+        env:
+          QUIETA: ${{ steps.decidir.outputs.quieta }}
+          ACCION: ${{ steps.decidir.outputs.accion }}
+          PARADA: ${{ steps.llave.outputs.parada || steps.preparar.outputs.parada }}
+          HAY: ${{ steps.preparar.outputs.hay }}
+        run: |
+          if [ "$QUIETA" = "si" ] || [ "$ACCION" = "parar" ] || [ -n "$PARADA" ] || [ "$HAY" = "no" ]; then
+            echo "sigue=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "sigue=si" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: حفظ الحالة
         if: steps.si.outputs.viva == 'si'
@@ -266,3 +283,22 @@ jobs:
           git add estado.json
           git commit -q -m "الحالة"
           git push -q origin HEAD:arabe-envio
+
+  # GitHub may not start the schedule above: the clock starts the next check
+  reloj:
+    needs: [mirar, comprobar, abrir, anotar]
+    if: always() && !cancelled() && needs.mirar.outputs.sigue == 'si'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: تشغيل الساعة
+        run: |
+          for i in 1 2 3 4 5; do
+            gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/arabe-reloj.yml/dispatches" -f ref=main && exit 0
+            sleep 20
+          done
+          exit 1
