@@ -69,6 +69,10 @@ jobs:
             *) python3 envio/envio.py decidir ;;
           esac
 
+      - name: في التجربة، ماذا كانت الأداة ستقرر الآن
+        if: steps.si.outputs.prueba == 'si'
+        run: GITHUB_OUTPUT=/dev/null python3 envio/envio.py decidir
+
       - name: فحص المفتاح
         id: llave
         if: steps.si.outputs.viva == 'si' && steps.decidir.outputs.accion != 'parar'
