@@ -116,7 +116,7 @@ class Decidir(Base):
     def test_segunda_cerrada_para(self):
         self.g.pr("traduccion-arabe-2", "closed", cerro="hxebolax")
         self.assertEqual(self.orden("decidir")["accion"], "parar")
-        self.assertEqual(self.orden("decidir"), {"accion": "nada", "cambio": "no"})        # said once
+        self.assertEqual(self.orden("decidir"), {"accion": "nada", "cambio": "no", "quieta": "si"})        # said once
 
     def test_grande_abierta_espera_y_unida_acaba(self):
         self.g.pr("traduccion-arabe-2", merged=True)

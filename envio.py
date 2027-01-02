@@ -301,7 +301,7 @@ def main(a):
             e["visto"] = e.get("motivo_visto")
         if e.get("parado"):
             decir(f"الأداة متوقفة. السبب: {e['parado']} للمتابعة شغّلها يدويًا واختر «متابعة بعد توقف».")
-            salida_de_paso(accion="nada", cambio="no")
+            salida_de_paso(accion="nada", cambio="no", quieta="si")
             return 0
         try:
             d = decidir(e.get("pequenas", False))
@@ -317,7 +317,7 @@ def main(a):
         if (hoy - datetime.date.fromisoformat(e.get("latido", "2000-01-01"))).days >= 20:      # GitHub stops the schedule of a repository with no activity
             e["latido"], cambio = hoy.isoformat(), True
         guardar(e)
-        salida_de_paso(accion=d["accion"], modo=d.get("modo", ""), rama=d.get("rama", ""), numero=d.get("numero", 0), cambio="si" if cambio else "no")
+        salida_de_paso(accion=d["accion"], modo=d.get("modo", ""), rama=d.get("rama", ""), numero=d.get("numero", 0), cambio="si" if cambio else "no", quieta="si" if d.get("fin") else "no")
         return 0
     try:
         if orden == "preparar":
@@ -344,7 +344,7 @@ def main(a):
             if motivo:
                 e.update(parado=motivo, motivo_visto=motivo, fecha=datetime.date.today().isoformat())
             guardar(e)
-            decir(f"توقفت الأداة. السبب: {motivo}" if motivo else "حدث خطأ غير متوقع. تحاول الأداة مرة أخرى بعد ساعة.")
+            decir(f"توقفت الأداة. السبب: {motivo}" if motivo else "حدث خطأ غير متوقع. تحاول الأداة مرة أخرى في الفحص التالي.")
     except Parada as p:
         decir(f"السبب: {p}")
         salida_de_paso(parada=str(p))
@@ -366,5 +366,5 @@ if __name__ == "__main__":
     except (urllib.error.URLError, TimeoutError) as error:
         if sys.argv[1] not in ("decidir", "llave"):
             raise
-        decir(f"لم يُجب GitHub الآن ({error}). تحاول الأداة مرة أخرى بعد ساعة.")
+        decir(f"لم يُجب GitHub الآن ({error}). تحاول الأداة مرة أخرى في الفحص التالي.")
         salida_de_paso(accion="nada", cambio="no")
