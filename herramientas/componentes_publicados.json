@@ -1,7 +1,7 @@
 {
  "idioma-en": {
-  "version": 22,
-  "huella": "de45fbbff14f3bfc9eb27c1a1ad78040f4bad8e2fad3141ae3ef010f3fe9f9ae",
+  "version": 23,
+  "huella": "490e54de82fdb059f426fa4226efe7b9615cf900e4738f3c11590462bd157f9e",
   "archivos": [
    "data/idiomas/en/mando_teclas.json",
    "data/idiomas/en/palabras.json",
@@ -14,6 +14,21 @@
    "data/docs/teclas_en.html"
   ],
   "novedades": [
+   {
+    "version": 23,
+    "juego": "1.8.11",
+    "texto": "Textos nuevos y corregidos, al día con la versión 1.8.11 del juego, y sus guías puestas al día.",
+    "textos": {
+     "es": "Textos nuevos y corregidos, al día con la versión 1.8.11 del juego, y sus guías puestas al día.",
+     "de": "Neue und verbesserte Texte, auf dem Stand von Version 1.8.11 des Spiels, und aktualisierte Anleitungen.",
+     "en": "New and corrected texts, up to date with version 1.8.11 of the game, and its guides brought up to date.",
+     "pl": "Nowe i poprawione teksty, zgodne z wersją gry 1.8.11, oraz zaktualizowane poradniki.",
+     "pt": "Textos novos e corrigidos, em dia com a versão 1.8.11 do jogo, e os seus guias atualizados.",
+     "ru": "Новые и исправленные тексты под версию игры 1.8.11 и обновлённые справки.",
+     "vi": "Văn bản mới và đã sửa, cập nhật theo phiên bản 1.8.11 của trò chơi, cùng các tài liệu hướng dẫn được cập nhật.",
+     "zh": "新增及修订文本，已同步至游戏1.8.11版本，附带最新指南。"
+    }
+   },
    {
     "version": 22,
     "juego": "1.8.10",
@@ -7697,8 +7712,8 @@
   ]
  },
  "docs-es": {
-  "version": 20,
-  "huella": "2206fd27c3c18a053660b17ef877bf09e218c55f044f59310d4776d80bcb5a71",
+  "version": 21,
+  "huella": "4391318e82477cf1bd5a4a3d728017ac0e6a434d7a1aaa5604856bc08a6b872f",
   "archivos": [
    "data/docs/cambiar_sonidos_es.html",
    "data/docs/editor_mods_es.html",
@@ -7708,6 +7723,21 @@
    "data/docs/teclas_es.html"
   ],
   "novedades": [
+   {
+    "version": 21,
+    "juego": "1.8.11",
+    "texto": "El manual y las guías, puestos al día con la versión 1.8.11 del juego.",
+    "textos": {
+     "es": "El manual y las guías, puestos al día con la versión 1.8.11 del juego.",
+     "de": "Das Handbuch und die Anleitungen, auf dem Stand von Version 1.8.11 des Spiels.",
+     "en": "The manual and the guides, brought up to date with version 1.8.11 of the game.",
+     "pl": "Instrukcja i poradniki zaktualizowane do wersji gry 1.8.11.",
+     "pt": "O manual e os guias, atualizados com a versão 1.8.11 do jogo.",
+     "ru": "Руководство и справки, обновлённые под версию игры 1.8.11.",
+     "vi": "Hướng dẫn sử dụng và các tài liệu hướng dẫn, cập nhật theo phiên bản 1.8.11 của trò chơi.",
+     "zh": "手册与指南已更新至游戏1.8.11版本。"
+    }
+   },
    {
     "version": 20,
     "juego": "1.8.10",
@@ -7890,8 +7920,8 @@
   ]
  },
  "sonidos-alternativo": {
-  "version": 18,
-  "huella": "cbab950153c46608befcfacab01b30031523188c7fbcec17e464efaf91606e2e",
+  "version": 19,
+  "huella": "3399b475eb4c12096e7225b604d1bdb498f651d6171208932616397feb97df43",
   "archivos": [
    "data/sonidos/alternativo/CREDITOS.txt",
    "data/sonidos/alternativo/a_tiro_entra.flac",
@@ -7925,6 +7955,24 @@
    "data/sonidos/alternativo/amartillar.flac",
    "data/sonidos/alternativo/amb_campo.flac",
    "data/sonidos/alternativo/amb_ciudad.flac",
+   "data/sonidos/alternativo/amb_dentro_almacen.flac",
+   "data/sonidos/alternativo/amb_dentro_animales.flac",
+   "data/sonidos/alternativo/amb_dentro_armeria.flac",
+   "data/sonidos/alternativo/amb_dentro_autobuses.flac",
+   "data/sonidos/alternativo/amb_dentro_bar.flac",
+   "data/sonidos/alternativo/amb_dentro_casa.flac",
+   "data/sonidos/alternativo/amb_dentro_casino.flac",
+   "data/sonidos/alternativo/amb_dentro_cine.flac",
+   "data/sonidos/alternativo/amb_dentro_clinica.flac",
+   "data/sonidos/alternativo/amb_dentro_comedor.flac",
+   "data/sonidos/alternativo/amb_dentro_comisaria.flac",
+   "data/sonidos/alternativo/amb_dentro_gimnasio.flac",
+   "data/sonidos/alternativo/amb_dentro_hotel.flac",
+   "data/sonidos/alternativo/amb_dentro_lonja.flac",
+   "data/sonidos/alternativo/amb_dentro_oficina.flac",
+   "data/sonidos/alternativo/amb_dentro_terminal.flac",
+   "data/sonidos/alternativo/amb_dentro_tienda.flac",
+   "data/sonidos/alternativo/amb_dentro_tren.flac",
    "data/sonidos/alternativo/amb_industrial.flac",
    "data/sonidos/alternativo/amb_mar.flac",
    "data/sonidos/alternativo/amb_montana.flac",
@@ -7952,6 +8000,9 @@
    "data/sonidos/alternativo/amigo_entra.flac",
    "data/sonidos/alternativo/amigo_sale.flac",
    "data/sonidos/alternativo/anillos.flac",
+   "data/sonidos/alternativo/animal_respira.flac",
+   "data/sonidos/alternativo/animal_silbido.flac",
+   "data/sonidos/alternativo/animal_tripas.flac",
    "data/sonidos/alternativo/animo_baja.flac",
    "data/sonidos/alternativo/animo_sube.flac",
    "data/sonidos/alternativo/apagon.flac",
@@ -8037,9 +8088,11 @@
    "data/sonidos/alternativo/bordillo.flac",
    "data/sonidos/alternativo/brazada.flac",
    "data/sonidos/alternativo/buho.flac",
+   "data/sonidos/alternativo/bulto_flota.flac",
    "data/sonidos/alternativo/buscando.flac",
    "data/sonidos/alternativo/caballo_relincho.flac",
    "data/sonidos/alternativo/caballos_galope.flac",
+   "data/sonidos/alternativo/cabana_salon.flac",
    "data/sonidos/alternativo/cabo_amarre.flac",
    "data/sonidos/alternativo/cadenas_grua.flac",
    "data/sonidos/alternativo/caida_moto.flac",
@@ -8066,6 +8119,7 @@
    "data/sonidos/alternativo/carcel_ambiente.flac",
    "data/sonidos/alternativo/carga_cajas.flac",
    "data/sonidos/alternativo/carga_electrica.flac",
+   "data/sonidos/alternativo/caricia_animal.flac",
    "data/sonidos/alternativo/carraca.flac",
    "data/sonidos/alternativo/carrete.flac",
    "data/sonidos/alternativo/cartas.flac",
@@ -8087,8 +8141,12 @@
    "data/sonidos/alternativo/ceder_llaves.flac",
    "data/sonidos/alternativo/celda.flac",
    "data/sonidos/alternativo/cementerio.flac",
+   "data/sonidos/alternativo/cepillar_caballo.flac",
    "data/sonidos/alternativo/cepillo_monedas.flac",
    "data/sonidos/alternativo/cerdo.flac",
+   "data/sonidos/alternativo/cerradura_abre.flac",
+   "data/sonidos/alternativo/cerradura_pin.flac",
+   "data/sonidos/alternativo/cerradura_rota.flac",
    "data/sonidos/alternativo/cesta.flac",
    "data/sonidos/alternativo/chapa_martillo.flac",
    "data/sonidos/alternativo/charla.flac",
@@ -8102,6 +8160,7 @@
    "data/sonidos/alternativo/choque_pared.flac",
    "data/sonidos/alternativo/cinturon_abrochar.flac",
    "data/sonidos/alternativo/cinturon_quitar.flac",
+   "data/sonidos/alternativo/circuito_zumbido.flac",
    "data/sonidos/alternativo/cisterna.flac",
    "data/sonidos/alternativo/cita.flac",
    "data/sonidos/alternativo/citas_deslizar.flac",
@@ -8223,6 +8282,7 @@
    "data/sonidos/alternativo/estadio_ocasion_rival.flac",
    "data/sonidos/alternativo/estadio_pitos.flac",
    "data/sonidos/alternativo/estadio_publico.flac",
+   "data/sonidos/alternativo/estadio_silencio.flac",
    "data/sonidos/alternativo/estadio_tarjeta_rival.flac",
    "data/sonidos/alternativo/estanque_peces.flac",
    "data/sonidos/alternativo/estrella_baja.flac",
@@ -8361,6 +8421,7 @@
    "data/sonidos/alternativo/inspeccion.flac",
    "data/sonidos/alternativo/intermitente.flac",
    "data/sonidos/alternativo/intermitente_rapido.flac",
+   "data/sonidos/alternativo/interruptor_cuadro.flac",
    "data/sonidos/alternativo/jabali_grunido.flac",
    "data/sonidos/alternativo/jaula_mina.flac",
    "data/sonidos/alternativo/jornada.flac",
@@ -8381,6 +8442,7 @@
    "data/sonidos/alternativo/laser_tatuaje.flac",
    "data/sonidos/alternativo/lata_cierre.flac",
    "data/sonidos/alternativo/latido.flac",
+   "data/sonidos/alternativo/latido_soplo.flac",
    "data/sonidos/alternativo/lavado_coches.flac",
    "data/sonidos/alternativo/lavadora.flac",
    "data/sonidos/alternativo/levantarse.flac",
@@ -8445,7 +8507,9 @@
    "data/sonidos/alternativo/lugar_tienda.flac",
    "data/sonidos/alternativo/lugar_tranvia.flac",
    "data/sonidos/alternativo/lugar_tren.flac",
+   "data/sonidos/alternativo/luz_roja.flac",
    "data/sonidos/alternativo/manguera.flac",
+   "data/sonidos/alternativo/manualidades.flac",
    "data/sonidos/alternativo/maquillaje_brocha.flac",
    "data/sonidos/alternativo/maquinilla_pelo.flac",
    "data/sonidos/alternativo/mar_socorro.flac",
@@ -8542,10 +8606,12 @@
    "data/sonidos/alternativo/olisquear.flac",
    "data/sonidos/alternativo/opera_aria.flac",
    "data/sonidos/alternativo/orden_acompanantes.flac",
+   "data/sonidos/alternativo/ordenar_vaca.flac",
    "data/sonidos/alternativo/organo.flac",
    "data/sonidos/alternativo/oveja.flac",
    "data/sonidos/alternativo/pack.pbd",
    "data/sonidos/alternativo/paisano.flac",
+   "data/sonidos/alternativo/paja_comedero.flac",
    "data/sonidos/alternativo/pajaro.flac",
    "data/sonidos/alternativo/palada_mineral.flac",
    "data/sonidos/alternativo/panico.flac",
@@ -8609,6 +8675,7 @@
    "data/sonidos/alternativo/po_recuento.flac",
    "data/sonidos/alternativo/po_secreto.flac",
    "data/sonidos/alternativo/policia_perdida.flac",
+   "data/sonidos/alternativo/pollitos.flac",
    "data/sonidos/alternativo/portatil_abrir.flac",
    "data/sonidos/alternativo/portatil_arranque.flac",
    "data/sonidos/alternativo/portatil_bateria.flac",
@@ -8655,6 +8722,7 @@
    "data/sonidos/alternativo/radio_cambio.flac",
    "data/sonidos/alternativo/radio_pirata.flac",
    "data/sonidos/alternativo/radio_taller.flac",
+   "data/sonidos/alternativo/radiobaliza_mar.flac",
    "data/sonidos/alternativo/ralenti_sano.flac",
    "data/sonidos/alternativo/rampa_aviso.flac",
    "data/sonidos/alternativo/rampa_ferry.flac",
@@ -8759,6 +8827,11 @@
    "data/sonidos/alternativo/taller_cliente.flac",
    "data/sonidos/alternativo/taller_golpe.flac",
    "data/sonidos/alternativo/taller_listo.flac",
+   "data/sonidos/alternativo/tambor_grada.flac",
+   "data/sonidos/alternativo/tambor_guia.flac",
+   "data/sonidos/alternativo/tambor_redoble.flac",
+   "data/sonidos/alternativo/tambor_ronda.flac",
+   "data/sonidos/alternativo/tambor_turno.flac",
    "data/sonidos/alternativo/tarea_cancelada.flac",
    "data/sonidos/alternativo/tarea_desmarca.flac",
    "data/sonidos/alternativo/tarea_marca.flac",
@@ -8769,6 +8842,8 @@
    "data/sonidos/alternativo/telefono_taller.flac",
    "data/sonidos/alternativo/teletransporte.flac",
    "data/sonidos/alternativo/telon.flac",
+   "data/sonidos/alternativo/temblor.flac",
+   "data/sonidos/alternativo/temblor_aviso.flac",
    "data/sonidos/alternativo/temporada_fin.flac",
    "data/sonidos/alternativo/temporal_ola.flac",
    "data/sonidos/alternativo/tenis_bote.flac",
@@ -8836,6 +8911,8 @@
    "data/sonidos/alternativo/trato.flac",
    "data/sonidos/alternativo/tren.flac",
    "data/sonidos/alternativo/tren_cruza.flac",
+   "data/sonidos/alternativo/tren_pasa.flac",
+   "data/sonidos/alternativo/tren_ralenti.flac",
    "data/sonidos/alternativo/tren_silbato.flac",
    "data/sonidos/alternativo/truco_accion.flac",
    "data/sonidos/alternativo/truco_activar.flac",
@@ -8871,6 +8948,21 @@
    "data/sonidos/alternativo/zurcir_ropa.flac"
   ],
   "novedades": [
+   {
+    "version": 19,
+    "juego": "1.8.11",
+    "texto": "Sonidos nuevos o cambiados, al día con la versión 1.8.11 del juego.",
+    "textos": {
+     "es": "Sonidos nuevos o cambiados, al día con la versión 1.8.11 del juego.",
+     "de": "Neue oder geänderte Geräusche, auf dem Stand von Version 1.8.11 des Spiels.",
+     "en": "New or changed sounds, up to date with version 1.8.11 of the game.",
+     "pl": "Nowe albo zmienione dźwięki, zgodne z wersją gry 1.8.11.",
+     "pt": "Sons novos ou alterados, em dia com a versão 1.8.11 do jogo.",
+     "ru": "Новые или изменённые звуки под версию игры 1.8.11.",
+     "vi": "Âm thanh mới hoặc đã thay đổi, cập nhật theo phiên bản 1.8.11 của trò chơi.",
+     "zh": "新增或调整的音效，已与游戏1.8.11版本同步。"
+    }
+   },
    {
     "version": 18,
     "juego": "1.8.10",
@@ -9040,8 +9132,8 @@
   ]
  },
  "sonidos-envolvente": {
-  "version": 18,
-  "huella": "bd19151aad6bd9d2e8c4b4d804f9cab2501943e616019ed96dbbdd30061dd5e5",
+  "version": 19,
+  "huella": "3d466d8c151fcad5c871f51ba7ed127887da321f8458c753ec345cd7ff25648a",
   "archivos": [
    "data/sonidos/envolvente/CREDITOS.txt",
    "data/sonidos/envolvente/a_tiro_entra.flac",
@@ -9075,6 +9167,24 @@
    "data/sonidos/envolvente/amartillar.flac",
    "data/sonidos/envolvente/amb_campo.ogg",
    "data/sonidos/envolvente/amb_ciudad.ogg",
+   "data/sonidos/envolvente/amb_dentro_almacen.flac",
+   "data/sonidos/envolvente/amb_dentro_animales.flac",
+   "data/sonidos/envolvente/amb_dentro_armeria.flac",
+   "data/sonidos/envolvente/amb_dentro_autobuses.flac",
+   "data/sonidos/envolvente/amb_dentro_bar.flac",
+   "data/sonidos/envolvente/amb_dentro_casa.flac",
+   "data/sonidos/envolvente/amb_dentro_casino.flac",
+   "data/sonidos/envolvente/amb_dentro_cine.flac",
+   "data/sonidos/envolvente/amb_dentro_clinica.flac",
+   "data/sonidos/envolvente/amb_dentro_comedor.flac",
+   "data/sonidos/envolvente/amb_dentro_comisaria.flac",
+   "data/sonidos/envolvente/amb_dentro_gimnasio.flac",
+   "data/sonidos/envolvente/amb_dentro_hotel.flac",
+   "data/sonidos/envolvente/amb_dentro_lonja.flac",
+   "data/sonidos/envolvente/amb_dentro_oficina.flac",
+   "data/sonidos/envolvente/amb_dentro_terminal.flac",
+   "data/sonidos/envolvente/amb_dentro_tienda.flac",
+   "data/sonidos/envolvente/amb_dentro_tren.flac",
    "data/sonidos/envolvente/amb_industrial.ogg",
    "data/sonidos/envolvente/amb_mar.ogg",
    "data/sonidos/envolvente/amb_montana.ogg",
@@ -9102,6 +9212,9 @@
    "data/sonidos/envolvente/amigo_entra.flac",
    "data/sonidos/envolvente/amigo_sale.flac",
    "data/sonidos/envolvente/anillos.flac",
+   "data/sonidos/envolvente/animal_respira.flac",
+   "data/sonidos/envolvente/animal_silbido.flac",
+   "data/sonidos/envolvente/animal_tripas.flac",
    "data/sonidos/envolvente/animo_baja.flac",
    "data/sonidos/envolvente/animo_sube.flac",
    "data/sonidos/envolvente/apagon.flac",
@@ -9187,9 +9300,11 @@
    "data/sonidos/envolvente/bordillo.flac",
    "data/sonidos/envolvente/brazada.flac",
    "data/sonidos/envolvente/buho.flac",
+   "data/sonidos/envolvente/bulto_flota.flac",
    "data/sonidos/envolvente/buscando.flac",
    "data/sonidos/envolvente/caballo_relincho.flac",
    "data/sonidos/envolvente/caballos_galope.flac",
+   "data/sonidos/envolvente/cabana_salon.flac",
    "data/sonidos/envolvente/cabo_amarre.flac",
    "data/sonidos/envolvente/cadenas_grua.flac",
    "data/sonidos/envolvente/caida_moto.flac",
@@ -9216,6 +9331,7 @@
    "data/sonidos/envolvente/carcel_ambiente.flac",
    "data/sonidos/envolvente/carga_cajas.flac",
    "data/sonidos/envolvente/carga_electrica.flac",
+   "data/sonidos/envolvente/caricia_animal.flac",
    "data/sonidos/envolvente/carraca.flac",
    "data/sonidos/envolvente/carrete.flac",
    "data/sonidos/envolvente/cartas.flac",
@@ -9237,8 +9353,12 @@
    "data/sonidos/envolvente/ceder_llaves.flac",
    "data/sonidos/envolvente/celda.flac",
    "data/sonidos/envolvente/cementerio.flac",
+   "data/sonidos/envolvente/cepillar_caballo.flac",
    "data/sonidos/envolvente/cepillo_monedas.flac",
    "data/sonidos/envolvente/cerdo.flac",
+   "data/sonidos/envolvente/cerradura_abre.flac",
+   "data/sonidos/envolvente/cerradura_pin.flac",
+   "data/sonidos/envolvente/cerradura_rota.flac",
    "data/sonidos/envolvente/cesta.flac",
    "data/sonidos/envolvente/chapa_martillo.flac",
    "data/sonidos/envolvente/charla.flac",
@@ -9252,6 +9372,7 @@
    "data/sonidos/envolvente/choque_pared.flac",
    "data/sonidos/envolvente/cinturon_abrochar.flac",
    "data/sonidos/envolvente/cinturon_quitar.flac",
+   "data/sonidos/envolvente/circuito_zumbido.flac",
    "data/sonidos/envolvente/cisterna.flac",
    "data/sonidos/envolvente/cita.flac",
    "data/sonidos/envolvente/citas_deslizar.flac",
@@ -9373,6 +9494,7 @@
    "data/sonidos/envolvente/estadio_ocasion_rival.flac",
    "data/sonidos/envolvente/estadio_pitos.flac",
    "data/sonidos/envolvente/estadio_publico.flac",
+   "data/sonidos/envolvente/estadio_silencio.flac",
    "data/sonidos/envolvente/estadio_tarjeta_rival.flac",
    "data/sonidos/envolvente/estanque_peces.flac",
    "data/sonidos/envolvente/estrella_baja.flac",
@@ -9511,6 +9633,7 @@
    "data/sonidos/envolvente/inspeccion.flac",
    "data/sonidos/envolvente/intermitente.flac",
    "data/sonidos/envolvente/intermitente_rapido.flac",
+   "data/sonidos/envolvente/interruptor_cuadro.flac",
    "data/sonidos/envolvente/jabali_grunido.flac",
    "data/sonidos/envolvente/jaula_mina.flac",
    "data/sonidos/envolvente/jornada.flac",
@@ -9531,6 +9654,7 @@
    "data/sonidos/envolvente/laser_tatuaje.flac",
    "data/sonidos/envolvente/lata_cierre.flac",
    "data/sonidos/envolvente/latido.flac",
+   "data/sonidos/envolvente/latido_soplo.flac",
    "data/sonidos/envolvente/lavado_coches.flac",
    "data/sonidos/envolvente/lavadora.flac",
    "data/sonidos/envolvente/levantarse.flac",
@@ -9595,7 +9719,9 @@
    "data/sonidos/envolvente/lugar_tienda.flac",
    "data/sonidos/envolvente/lugar_tranvia.flac",
    "data/sonidos/envolvente/lugar_tren.flac",
+   "data/sonidos/envolvente/luz_roja.flac",
    "data/sonidos/envolvente/manguera.flac",
+   "data/sonidos/envolvente/manualidades.flac",
    "data/sonidos/envolvente/maquillaje_brocha.flac",
    "data/sonidos/envolvente/maquinilla_pelo.flac",
    "data/sonidos/envolvente/mar_socorro.flac",
@@ -9692,10 +9818,12 @@
    "data/sonidos/envolvente/olisquear.flac",
    "data/sonidos/envolvente/opera_aria.flac",
    "data/sonidos/envolvente/orden_acompanantes.flac",
+   "data/sonidos/envolvente/ordenar_vaca.flac",
    "data/sonidos/envolvente/organo.flac",
    "data/sonidos/envolvente/oveja.flac",
    "data/sonidos/envolvente/pack.pbd",
    "data/sonidos/envolvente/paisano.flac",
+   "data/sonidos/envolvente/paja_comedero.flac",
    "data/sonidos/envolvente/pajaro.flac",
    "data/sonidos/envolvente/palada_mineral.flac",
    "data/sonidos/envolvente/panico.flac",
@@ -9759,6 +9887,7 @@
    "data/sonidos/envolvente/po_recuento.flac",
    "data/sonidos/envolvente/po_secreto.flac",
    "data/sonidos/envolvente/policia_perdida.flac",
+   "data/sonidos/envolvente/pollitos.flac",
    "data/sonidos/envolvente/portatil_abrir.flac",
    "data/sonidos/envolvente/portatil_arranque.flac",
    "data/sonidos/envolvente/portatil_bateria.flac",
@@ -9805,6 +9934,7 @@
    "data/sonidos/envolvente/radio_cambio.flac",
    "data/sonidos/envolvente/radio_pirata.flac",
    "data/sonidos/envolvente/radio_taller.flac",
+   "data/sonidos/envolvente/radiobaliza_mar.flac",
    "data/sonidos/envolvente/ralenti_sano.flac",
    "data/sonidos/envolvente/rampa_aviso.flac",
    "data/sonidos/envolvente/rampa_ferry.flac",
@@ -9909,6 +10039,11 @@
    "data/sonidos/envolvente/taller_cliente.flac",
    "data/sonidos/envolvente/taller_golpe.flac",
    "data/sonidos/envolvente/taller_listo.flac",
+   "data/sonidos/envolvente/tambor_grada.flac",
+   "data/sonidos/envolvente/tambor_guia.flac",
+   "data/sonidos/envolvente/tambor_redoble.flac",
+   "data/sonidos/envolvente/tambor_ronda.flac",
+   "data/sonidos/envolvente/tambor_turno.flac",
    "data/sonidos/envolvente/tarea_cancelada.flac",
    "data/sonidos/envolvente/tarea_desmarca.flac",
    "data/sonidos/envolvente/tarea_marca.flac",
@@ -9919,6 +10054,8 @@
    "data/sonidos/envolvente/telefono_taller.flac",
    "data/sonidos/envolvente/teletransporte.flac",
    "data/sonidos/envolvente/telon.flac",
+   "data/sonidos/envolvente/temblor.flac",
+   "data/sonidos/envolvente/temblor_aviso.flac",
    "data/sonidos/envolvente/temporada_fin.flac",
    "data/sonidos/envolvente/temporal_ola.flac",
    "data/sonidos/envolvente/tenis_bote.flac",
@@ -9986,6 +10123,8 @@
    "data/sonidos/envolvente/trato.flac",
    "data/sonidos/envolvente/tren.flac",
    "data/sonidos/envolvente/tren_cruza.flac",
+   "data/sonidos/envolvente/tren_pasa.flac",
+   "data/sonidos/envolvente/tren_ralenti.flac",
    "data/sonidos/envolvente/tren_silbato.flac",
    "data/sonidos/envolvente/truco_accion.flac",
    "data/sonidos/envolvente/truco_activar.flac",
@@ -10021,6 +10160,21 @@
    "data/sonidos/envolvente/zurcir_ropa.flac"
   ],
   "novedades": [
+   {
+    "version": 19,
+    "juego": "1.8.11",
+    "texto": "Sonidos nuevos o cambiados, al día con la versión 1.8.11 del juego.",
+    "textos": {
+     "es": "Sonidos nuevos o cambiados, al día con la versión 1.8.11 del juego.",
+     "de": "Neue oder geänderte Geräusche, auf dem Stand von Version 1.8.11 des Spiels.",
+     "en": "New or changed sounds, up to date with version 1.8.11 of the game.",
+     "pl": "Nowe albo zmienione dźwięki, zgodne z wersją gry 1.8.11.",
+     "pt": "Sons novos ou alterados, em dia com a versão 1.8.11 do jogo.",
+     "ru": "Новые или изменённые звуки под версию игры 1.8.11.",
+     "vi": "Âm thanh mới hoặc đã thay đổi, cập nhật theo phiên bản 1.8.11 của trò chơi.",
+     "zh": "新增或调整的音效，已与游戏1.8.11版本同步。"
+    }
+   },
    {
     "version": 18,
     "juego": "1.8.10",
@@ -10190,8 +10344,8 @@
   ]
  },
  "sonidos-realista": {
-  "version": 18,
-  "huella": "bfa09c38ae45470c7a7ebd700b093878d6af4098cfaa964ff2ec2edbe38312df",
+  "version": 19,
+  "huella": "d0b3d099933789e64aedd48b52e23ef8bf208e9054a1847434038edd436fb19e",
   "archivos": [
    "data/sonidos/realista/CREDITOS.txt",
    "data/sonidos/realista/a_tiro_entra.flac",
@@ -10225,6 +10379,24 @@
    "data/sonidos/realista/amartillar.flac",
    "data/sonidos/realista/amb_campo.flac",
    "data/sonidos/realista/amb_ciudad.flac",
+   "data/sonidos/realista/amb_dentro_almacen.flac",
+   "data/sonidos/realista/amb_dentro_animales.flac",
+   "data/sonidos/realista/amb_dentro_armeria.flac",
+   "data/sonidos/realista/amb_dentro_autobuses.flac",
+   "data/sonidos/realista/amb_dentro_bar.flac",
+   "data/sonidos/realista/amb_dentro_casa.flac",
+   "data/sonidos/realista/amb_dentro_casino.flac",
+   "data/sonidos/realista/amb_dentro_cine.flac",
+   "data/sonidos/realista/amb_dentro_clinica.flac",
+   "data/sonidos/realista/amb_dentro_comedor.flac",
+   "data/sonidos/realista/amb_dentro_comisaria.flac",
+   "data/sonidos/realista/amb_dentro_gimnasio.flac",
+   "data/sonidos/realista/amb_dentro_hotel.flac",
+   "data/sonidos/realista/amb_dentro_lonja.flac",
+   "data/sonidos/realista/amb_dentro_oficina.flac",
+   "data/sonidos/realista/amb_dentro_terminal.flac",
+   "data/sonidos/realista/amb_dentro_tienda.flac",
+   "data/sonidos/realista/amb_dentro_tren.flac",
    "data/sonidos/realista/amb_industrial.flac",
    "data/sonidos/realista/amb_mar.flac",
    "data/sonidos/realista/amb_montana.flac",
@@ -10252,6 +10424,9 @@
    "data/sonidos/realista/amigo_entra.flac",
    "data/sonidos/realista/amigo_sale.flac",
    "data/sonidos/realista/anillos.flac",
+   "data/sonidos/realista/animal_respira.flac",
+   "data/sonidos/realista/animal_silbido.flac",
+   "data/sonidos/realista/animal_tripas.flac",
    "data/sonidos/realista/animo_baja.flac",
    "data/sonidos/realista/animo_sube.flac",
    "data/sonidos/realista/apagon.flac",
@@ -10337,9 +10512,11 @@
    "data/sonidos/realista/bordillo.flac",
    "data/sonidos/realista/brazada.flac",
    "data/sonidos/realista/buho.flac",
+   "data/sonidos/realista/bulto_flota.flac",
    "data/sonidos/realista/buscando.flac",
    "data/sonidos/realista/caballo_relincho.flac",
    "data/sonidos/realista/caballos_galope.flac",
+   "data/sonidos/realista/cabana_salon.flac",
    "data/sonidos/realista/cabo_amarre.flac",
    "data/sonidos/realista/cadenas_grua.flac",
    "data/sonidos/realista/caida_moto.flac",
@@ -10366,6 +10543,7 @@
    "data/sonidos/realista/carcel_ambiente.flac",
    "data/sonidos/realista/carga_cajas.flac",
    "data/sonidos/realista/carga_electrica.flac",
+   "data/sonidos/realista/caricia_animal.flac",
    "data/sonidos/realista/carraca.flac",
    "data/sonidos/realista/carrete.flac",
    "data/sonidos/realista/cartas.flac",
@@ -10387,8 +10565,12 @@
    "data/sonidos/realista/ceder_llaves.flac",
    "data/sonidos/realista/celda.flac",
    "data/sonidos/realista/cementerio.flac",
+   "data/sonidos/realista/cepillar_caballo.flac",
    "data/sonidos/realista/cepillo_monedas.flac",
    "data/sonidos/realista/cerdo.flac",
+   "data/sonidos/realista/cerradura_abre.flac",
+   "data/sonidos/realista/cerradura_pin.flac",
+   "data/sonidos/realista/cerradura_rota.flac",
    "data/sonidos/realista/cesta.flac",
    "data/sonidos/realista/chapa_martillo.flac",
    "data/sonidos/realista/charla.flac",
@@ -10402,6 +10584,7 @@
    "data/sonidos/realista/choque_pared.flac",
    "data/sonidos/realista/cinturon_abrochar.flac",
    "data/sonidos/realista/cinturon_quitar.flac",
+   "data/sonidos/realista/circuito_zumbido.flac",
    "data/sonidos/realista/cisterna.flac",
    "data/sonidos/realista/cita.flac",
    "data/sonidos/realista/citas_deslizar.flac",
@@ -10523,6 +10706,7 @@
    "data/sonidos/realista/estadio_ocasion_rival.flac",
    "data/sonidos/realista/estadio_pitos.flac",
    "data/sonidos/realista/estadio_publico.flac",
+   "data/sonidos/realista/estadio_silencio.flac",
    "data/sonidos/realista/estadio_tarjeta_rival.flac",
    "data/sonidos/realista/estanque_peces.flac",
    "data/sonidos/realista/estrella_baja.flac",
@@ -10661,6 +10845,7 @@
    "data/sonidos/realista/inspeccion.flac",
    "data/sonidos/realista/intermitente.flac",
    "data/sonidos/realista/intermitente_rapido.flac",
+   "data/sonidos/realista/interruptor_cuadro.flac",
    "data/sonidos/realista/jabali_grunido.flac",
    "data/sonidos/realista/jaula_mina.flac",
    "data/sonidos/realista/jornada.flac",
@@ -10681,6 +10866,7 @@
    "data/sonidos/realista/laser_tatuaje.flac",
    "data/sonidos/realista/lata_cierre.flac",
    "data/sonidos/realista/latido.flac",
+   "data/sonidos/realista/latido_soplo.flac",
    "data/sonidos/realista/lavado_coches.flac",
    "data/sonidos/realista/lavadora.flac",
    "data/sonidos/realista/levantarse.flac",
@@ -10745,7 +10931,9 @@
    "data/sonidos/realista/lugar_tienda.flac",
    "data/sonidos/realista/lugar_tranvia.flac",
    "data/sonidos/realista/lugar_tren.flac",
+   "data/sonidos/realista/luz_roja.flac",
    "data/sonidos/realista/manguera.flac",
+   "data/sonidos/realista/manualidades.flac",
    "data/sonidos/realista/maquillaje_brocha.flac",
    "data/sonidos/realista/maquinilla_pelo.flac",
    "data/sonidos/realista/mar_socorro.flac",
@@ -10842,10 +11030,12 @@
    "data/sonidos/realista/olisquear.flac",
    "data/sonidos/realista/opera_aria.flac",
    "data/sonidos/realista/orden_acompanantes.flac",
+   "data/sonidos/realista/ordenar_vaca.flac",
    "data/sonidos/realista/organo.flac",
    "data/sonidos/realista/oveja.flac",
    "data/sonidos/realista/pack.pbd",
    "data/sonidos/realista/paisano.flac",
+   "data/sonidos/realista/paja_comedero.flac",
    "data/sonidos/realista/pajaro.flac",
    "data/sonidos/realista/palada_mineral.flac",
    "data/sonidos/realista/panico.flac",
@@ -10909,6 +11099,7 @@
    "data/sonidos/realista/po_recuento.flac",
    "data/sonidos/realista/po_secreto.flac",
    "data/sonidos/realista/policia_perdida.flac",
+   "data/sonidos/realista/pollitos.flac",
    "data/sonidos/realista/portatil_abrir.flac",
    "data/sonidos/realista/portatil_arranque.flac",
    "data/sonidos/realista/portatil_bateria.flac",
@@ -10955,6 +11146,7 @@
    "data/sonidos/realista/radio_cambio.flac",
    "data/sonidos/realista/radio_pirata.flac",
    "data/sonidos/realista/radio_taller.flac",
+   "data/sonidos/realista/radiobaliza_mar.flac",
    "data/sonidos/realista/ralenti_sano.flac",
    "data/sonidos/realista/rampa_aviso.flac",
    "data/sonidos/realista/rampa_ferry.flac",
@@ -11059,6 +11251,11 @@
    "data/sonidos/realista/taller_cliente.flac",
    "data/sonidos/realista/taller_golpe.flac",
    "data/sonidos/realista/taller_listo.flac",
+   "data/sonidos/realista/tambor_grada.flac",
+   "data/sonidos/realista/tambor_guia.flac",
+   "data/sonidos/realista/tambor_redoble.flac",
+   "data/sonidos/realista/tambor_ronda.flac",
+   "data/sonidos/realista/tambor_turno.flac",
    "data/sonidos/realista/tarea_cancelada.flac",
    "data/sonidos/realista/tarea_desmarca.flac",
    "data/sonidos/realista/tarea_marca.flac",
@@ -11069,6 +11266,8 @@
    "data/sonidos/realista/telefono_taller.flac",
    "data/sonidos/realista/teletransporte.flac",
    "data/sonidos/realista/telon.flac",
+   "data/sonidos/realista/temblor.flac",
+   "data/sonidos/realista/temblor_aviso.flac",
    "data/sonidos/realista/temporada_fin.flac",
    "data/sonidos/realista/temporal_ola.flac",
    "data/sonidos/realista/tenis_bote.flac",
@@ -11136,6 +11335,8 @@
    "data/sonidos/realista/trato.flac",
    "data/sonidos/realista/tren.flac",
    "data/sonidos/realista/tren_cruza.flac",
+   "data/sonidos/realista/tren_pasa.flac",
+   "data/sonidos/realista/tren_ralenti.flac",
    "data/sonidos/realista/tren_silbato.flac",
    "data/sonidos/realista/truco_accion.flac",
    "data/sonidos/realista/truco_activar.flac",
@@ -11171,6 +11372,21 @@
    "data/sonidos/realista/zurcir_ropa.flac"
   ],
   "novedades": [
+   {
+    "version": 19,
+    "juego": "1.8.11",
+    "texto": "Sonidos nuevos o cambiados, al día con la versión 1.8.11 del juego.",
+    "textos": {
+     "es": "Sonidos nuevos o cambiados, al día con la versión 1.8.11 del juego.",
+     "de": "Neue oder geänderte Geräusche, auf dem Stand von Version 1.8.11 des Spiels.",
+     "en": "New or changed sounds, up to date with version 1.8.11 of the game.",
+     "pl": "Nowe albo zmienione dźwięki, zgodne z wersją gry 1.8.11.",
+     "pt": "Sons novos ou alterados, em dia com a versão 1.8.11 do jogo.",
+     "ru": "Новые или изменённые звуки под версию игры 1.8.11.",
+     "vi": "Âm thanh mới hoặc đã thay đổi, cập nhật theo phiên bản 1.8.11 của trò chơi.",
+     "zh": "新增或调整的音效，已与游戏1.8.11版本同步。"
+    }
+   },
    {
     "version": 18,
     "juego": "1.8.10",
@@ -11340,8 +11556,8 @@
   ]
  },
  "sonidos-retro": {
-  "version": 18,
-  "huella": "03f558fbab80bf0450b5adf6300a83fec2889406cdb997cdc37c1cdc85e36a25",
+  "version": 19,
+  "huella": "2c5add13344974b775d51a8dbfd095c7a26342bf46d4ef7b2e16fc5eac82b409",
   "archivos": [
    "data/sonidos/retro/CREDITOS.txt",
    "data/sonidos/retro/a_tiro_entra.flac",
@@ -11375,6 +11591,24 @@
    "data/sonidos/retro/amartillar.flac",
    "data/sonidos/retro/amb_campo.flac",
    "data/sonidos/retro/amb_ciudad.flac",
+   "data/sonidos/retro/amb_dentro_almacen.flac",
+   "data/sonidos/retro/amb_dentro_animales.flac",
+   "data/sonidos/retro/amb_dentro_armeria.flac",
+   "data/sonidos/retro/amb_dentro_autobuses.flac",
+   "data/sonidos/retro/amb_dentro_bar.flac",
+   "data/sonidos/retro/amb_dentro_casa.flac",
+   "data/sonidos/retro/amb_dentro_casino.flac",
+   "data/sonidos/retro/amb_dentro_cine.flac",
+   "data/sonidos/retro/amb_dentro_clinica.flac",
+   "data/sonidos/retro/amb_dentro_comedor.flac",
+   "data/sonidos/retro/amb_dentro_comisaria.flac",
+   "data/sonidos/retro/amb_dentro_gimnasio.flac",
+   "data/sonidos/retro/amb_dentro_hotel.flac",
+   "data/sonidos/retro/amb_dentro_lonja.flac",
+   "data/sonidos/retro/amb_dentro_oficina.flac",
+   "data/sonidos/retro/amb_dentro_terminal.flac",
+   "data/sonidos/retro/amb_dentro_tienda.flac",
+   "data/sonidos/retro/amb_dentro_tren.flac",
    "data/sonidos/retro/amb_industrial.flac",
    "data/sonidos/retro/amb_mar.flac",
    "data/sonidos/retro/amb_montana.flac",
@@ -11402,6 +11636,9 @@
    "data/sonidos/retro/amigo_entra.flac",
    "data/sonidos/retro/amigo_sale.flac",
    "data/sonidos/retro/anillos.flac",
+   "data/sonidos/retro/animal_respira.flac",
+   "data/sonidos/retro/animal_silbido.flac",
+   "data/sonidos/retro/animal_tripas.flac",
    "data/sonidos/retro/animo_baja.flac",
    "data/sonidos/retro/animo_sube.flac",
    "data/sonidos/retro/apagon.flac",
@@ -11487,9 +11724,11 @@
    "data/sonidos/retro/bordillo.flac",
    "data/sonidos/retro/brazada.flac",
    "data/sonidos/retro/buho.flac",
+   "data/sonidos/retro/bulto_flota.flac",
    "data/sonidos/retro/buscando.flac",
    "data/sonidos/retro/caballo_relincho.flac",
    "data/sonidos/retro/caballos_galope.flac",
+   "data/sonidos/retro/cabana_salon.flac",
    "data/sonidos/retro/cabo_amarre.flac",
    "data/sonidos/retro/cadenas_grua.flac",
    "data/sonidos/retro/caida_moto.flac",
@@ -11516,6 +11755,7 @@
    "data/sonidos/retro/carcel_ambiente.flac",
    "data/sonidos/retro/carga_cajas.flac",
    "data/sonidos/retro/carga_electrica.flac",
+   "data/sonidos/retro/caricia_animal.flac",
    "data/sonidos/retro/carraca.flac",
    "data/sonidos/retro/carrete.flac",
    "data/sonidos/retro/cartas.flac",
@@ -11537,8 +11777,12 @@
    "data/sonidos/retro/ceder_llaves.flac",
    "data/sonidos/retro/celda.flac",
    "data/sonidos/retro/cementerio.flac",
+   "data/sonidos/retro/cepillar_caballo.flac",
    "data/sonidos/retro/cepillo_monedas.flac",
    "data/sonidos/retro/cerdo.flac",
+   "data/sonidos/retro/cerradura_abre.flac",
+   "data/sonidos/retro/cerradura_pin.flac",
+   "data/sonidos/retro/cerradura_rota.flac",
    "data/sonidos/retro/cesta.flac",
    "data/sonidos/retro/chapa_martillo.flac",
    "data/sonidos/retro/charla.flac",
@@ -11552,6 +11796,7 @@
    "data/sonidos/retro/choque_pared.flac",
    "data/sonidos/retro/cinturon_abrochar.flac",
    "data/sonidos/retro/cinturon_quitar.flac",
+   "data/sonidos/retro/circuito_zumbido.flac",
    "data/sonidos/retro/cisterna.flac",
    "data/sonidos/retro/cita.flac",
    "data/sonidos/retro/citas_deslizar.flac",
@@ -11673,6 +11918,7 @@
    "data/sonidos/retro/estadio_ocasion_rival.flac",
    "data/sonidos/retro/estadio_pitos.flac",
    "data/sonidos/retro/estadio_publico.flac",
+   "data/sonidos/retro/estadio_silencio.flac",
    "data/sonidos/retro/estadio_tarjeta_rival.flac",
    "data/sonidos/retro/estanque_peces.flac",
    "data/sonidos/retro/estrella_baja.flac",
@@ -11811,6 +12057,7 @@
    "data/sonidos/retro/inspeccion.flac",
    "data/sonidos/retro/intermitente.flac",
    "data/sonidos/retro/intermitente_rapido.flac",
+   "data/sonidos/retro/interruptor_cuadro.flac",
    "data/sonidos/retro/jabali_grunido.flac",
    "data/sonidos/retro/jaula_mina.flac",
    "data/sonidos/retro/jornada.flac",
@@ -11831,6 +12078,7 @@
    "data/sonidos/retro/laser_tatuaje.flac",
    "data/sonidos/retro/lata_cierre.flac",
    "data/sonidos/retro/latido.flac",
+   "data/sonidos/retro/latido_soplo.flac",
    "data/sonidos/retro/lavado_coches.flac",
    "data/sonidos/retro/lavadora.flac",
    "data/sonidos/retro/levantarse.flac",
@@ -11895,7 +12143,9 @@
    "data/sonidos/retro/lugar_tienda.flac",
    "data/sonidos/retro/lugar_tranvia.flac",
    "data/sonidos/retro/lugar_tren.flac",
+   "data/sonidos/retro/luz_roja.flac",
    "data/sonidos/retro/manguera.flac",
+   "data/sonidos/retro/manualidades.flac",
    "data/sonidos/retro/maquillaje_brocha.flac",
    "data/sonidos/retro/maquinilla_pelo.flac",
    "data/sonidos/retro/mar_socorro.flac",
@@ -11992,10 +12242,12 @@
    "data/sonidos/retro/olisquear.flac",
    "data/sonidos/retro/opera_aria.flac",
    "data/sonidos/retro/orden_acompanantes.flac",
+   "data/sonidos/retro/ordenar_vaca.flac",
    "data/sonidos/retro/organo.flac",
    "data/sonidos/retro/oveja.flac",
    "data/sonidos/retro/pack.pbd",
    "data/sonidos/retro/paisano.flac",
+   "data/sonidos/retro/paja_comedero.flac",
    "data/sonidos/retro/pajaro.flac",
    "data/sonidos/retro/palada_mineral.flac",
    "data/sonidos/retro/panico.flac",
@@ -12059,6 +12311,7 @@
    "data/sonidos/retro/po_recuento.flac",
    "data/sonidos/retro/po_secreto.flac",
    "data/sonidos/retro/policia_perdida.flac",
+   "data/sonidos/retro/pollitos.flac",
    "data/sonidos/retro/portatil_abrir.flac",
    "data/sonidos/retro/portatil_arranque.flac",
    "data/sonidos/retro/portatil_bateria.flac",
@@ -12105,6 +12358,7 @@
    "data/sonidos/retro/radio_cambio.flac",
    "data/sonidos/retro/radio_pirata.flac",
    "data/sonidos/retro/radio_taller.flac",
+   "data/sonidos/retro/radiobaliza_mar.flac",
    "data/sonidos/retro/ralenti_sano.flac",
    "data/sonidos/retro/rampa_aviso.flac",
    "data/sonidos/retro/rampa_ferry.flac",
@@ -12209,6 +12463,11 @@
    "data/sonidos/retro/taller_cliente.flac",
    "data/sonidos/retro/taller_golpe.flac",
    "data/sonidos/retro/taller_listo.flac",
+   "data/sonidos/retro/tambor_grada.flac",
+   "data/sonidos/retro/tambor_guia.flac",
+   "data/sonidos/retro/tambor_redoble.flac",
+   "data/sonidos/retro/tambor_ronda.flac",
+   "data/sonidos/retro/tambor_turno.flac",
    "data/sonidos/retro/tarea_cancelada.flac",
    "data/sonidos/retro/tarea_desmarca.flac",
    "data/sonidos/retro/tarea_marca.flac",
@@ -12219,6 +12478,8 @@
    "data/sonidos/retro/telefono_taller.flac",
    "data/sonidos/retro/teletransporte.flac",
    "data/sonidos/retro/telon.flac",
+   "data/sonidos/retro/temblor.flac",
+   "data/sonidos/retro/temblor_aviso.flac",
    "data/sonidos/retro/temporada_fin.flac",
    "data/sonidos/retro/temporal_ola.flac",
    "data/sonidos/retro/tenis_bote.flac",
@@ -12286,6 +12547,8 @@
    "data/sonidos/retro/trato.flac",
    "data/sonidos/retro/tren.flac",
    "data/sonidos/retro/tren_cruza.flac",
+   "data/sonidos/retro/tren_pasa.flac",
+   "data/sonidos/retro/tren_ralenti.flac",
    "data/sonidos/retro/tren_silbato.flac",
    "data/sonidos/retro/truco_accion.flac",
    "data/sonidos/retro/truco_activar.flac",
@@ -12321,6 +12584,21 @@
    "data/sonidos/retro/zurcir_ropa.flac"
   ],
   "novedades": [
+   {
+    "version": 19,
+    "juego": "1.8.11",
+    "texto": "Sonidos nuevos o cambiados, al día con la versión 1.8.11 del juego.",
+    "textos": {
+     "es": "Sonidos nuevos o cambiados, al día con la versión 1.8.11 del juego.",
+     "de": "Neue oder geänderte Geräusche, auf dem Stand von Version 1.8.11 des Spiels.",
+     "en": "New or changed sounds, up to date with version 1.8.11 of the game.",
+     "pl": "Nowe albo zmienione dźwięki, zgodne z wersją gry 1.8.11.",
+     "pt": "Sons novos ou alterados, em dia com a versão 1.8.11 do jogo.",
+     "ru": "Новые или изменённые звуки под версию игры 1.8.11.",
+     "vi": "Âm thanh mới hoặc đã thay đổi, cập nhật theo phiên bản 1.8.11 của trò chơi.",
+     "zh": "新增或调整的音效，已与游戏1.8.11版本同步。"
+    }
+   },
    {
     "version": 18,
     "juego": "1.8.10",
@@ -12490,12 +12768,27 @@
   ]
  },
  "mod-bahia_del_ocaso": {
-  "version": 18,
-  "huella": "2453a503134128207e9d5792586edb48b15b706def2e54df4b67e770e5c901fa",
+  "version": 19,
+  "huella": "52f88f851d7265dd2bb92ee093030b42296b60882080d4079a0da8a0affed678",
   "archivos": [
    "data/mods/bahia_del_ocaso.pbm"
   ],
   "novedades": [
+   {
+    "version": 19,
+    "juego": "1.8.11",
+    "texto": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+    "textos": {
+     "es": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+     "de": "Änderungen am Mod, auf dem Stand von Version 1.8.11 des Spiels.",
+     "en": "Changes to the mod, up to date with version 1.8.11 of the game.",
+     "pl": "Zmiany w modzie, zgodne z wersją gry 1.8.11.",
+     "pt": "Mudanças no mod, em dia com a versão 1.8.11 do jogo.",
+     "ru": "Изменения в моде под версию игры 1.8.11.",
+     "vi": "Thay đổi trong bản mod, cập nhật theo phiên bản 1.8.11 của trò chơi.",
+     "zh": "模组更新日志，与游戏1.8.11版本同步。"
+    }
+   },
    {
     "version": 18,
     "juego": "1.8.10",
@@ -12665,12 +12958,27 @@
   ]
  },
  "mod-costa_dorada": {
-  "version": 18,
-  "huella": "fe6328eff7cfd4af2ca2b33a48c746c5058c5cddb0d297f138a1aafcfcb3a4a3",
+  "version": 19,
+  "huella": "5a3ffb764508ef66814d143560270aa5bd08957d9c4e38deb94be586d539be57",
   "archivos": [
    "data/mods/costa_dorada.pbm"
   ],
   "novedades": [
+   {
+    "version": 19,
+    "juego": "1.8.11",
+    "texto": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+    "textos": {
+     "es": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+     "de": "Änderungen am Mod, auf dem Stand von Version 1.8.11 des Spiels.",
+     "en": "Changes to the mod, up to date with version 1.8.11 of the game.",
+     "pl": "Zmiany w modzie, zgodne z wersją gry 1.8.11.",
+     "pt": "Mudanças no mod, em dia com a versão 1.8.11 do jogo.",
+     "ru": "Изменения в моде под версию игры 1.8.11.",
+     "vi": "Thay đổi trong bản mod, cập nhật theo phiên bản 1.8.11 của trò chơi.",
+     "zh": "模组更新日志，与游戏1.8.11版本同步。"
+    }
+   },
    {
     "version": 18,
     "juego": "1.8.10",
@@ -12840,12 +13148,27 @@
   ]
  },
  "mod-isla_de_los_vientos": {
-  "version": 18,
-  "huella": "0d8d05d34d4ad107786c1e1bc38e78c325e0abab012be391c08a2ef5a022da25",
+  "version": 19,
+  "huella": "6931b8bcf7d254c888ab6657d2dfec49951018052dee34ab094d873f8a73d8e0",
   "archivos": [
    "data/mods/isla_de_los_vientos.pbm"
   ],
   "novedades": [
+   {
+    "version": 19,
+    "juego": "1.8.11",
+    "texto": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+    "textos": {
+     "es": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+     "de": "Änderungen am Mod, auf dem Stand von Version 1.8.11 des Spiels.",
+     "en": "Changes to the mod, up to date with version 1.8.11 of the game.",
+     "pl": "Zmiany w modzie, zgodne z wersją gry 1.8.11.",
+     "pt": "Mudanças no mod, em dia com a versão 1.8.11 do jogo.",
+     "ru": "Изменения в моде под версию игры 1.8.11.",
+     "vi": "Thay đổi trong bản mod, cập nhật theo phiên bản 1.8.11 của trò chơi.",
+     "zh": "模组更新日志，与游戏1.8.11版本同步。"
+    }
+   },
    {
     "version": 18,
     "juego": "1.8.10",
@@ -13015,12 +13338,27 @@
   ]
  },
  "mod-motor_y_asfalto": {
-  "version": 18,
-  "huella": "1bc6d129d50199e68e550290008e661cbc0ed7cfcec5a05b65792cb0a77ec827",
+  "version": 19,
+  "huella": "f6192e48d7f75326859f3b6a495f3974c5901b248c6276754c0aebdc0b67f445",
   "archivos": [
    "data/mods/motor_y_asfalto.pbm"
   ],
   "novedades": [
+   {
+    "version": 19,
+    "juego": "1.8.11",
+    "texto": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+    "textos": {
+     "es": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+     "de": "Änderungen am Mod, auf dem Stand von Version 1.8.11 des Spiels.",
+     "en": "Changes to the mod, up to date with version 1.8.11 of the game.",
+     "pl": "Zmiany w modzie, zgodne z wersją gry 1.8.11.",
+     "pt": "Mudanças no mod, em dia com a versão 1.8.11 do jogo.",
+     "ru": "Изменения в моде под версию игры 1.8.11.",
+     "vi": "Thay đổi trong bản mod, cập nhật theo phiên bản 1.8.11 của trò chơi.",
+     "zh": "模组更新日志，与游戏1.8.11版本同步。"
+    }
+   },
    {
     "version": 18,
     "juego": "1.8.10",
@@ -13190,12 +13528,27 @@
   ]
  },
  "mod-noches_de_neon": {
-  "version": 18,
-  "huella": "473e9aedf2e6227a366e4adc5965a5fd64ccd18bf14df53ebfa1cac73118f068",
+  "version": 19,
+  "huella": "25219076c25d239b37fb2cb213ae888bba0ab6c2d5f1bbffe6b12cca1eb69766",
   "archivos": [
    "data/mods/noches_de_neon.pbm"
   ],
   "novedades": [
+   {
+    "version": 19,
+    "juego": "1.8.11",
+    "texto": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+    "textos": {
+     "es": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+     "de": "Änderungen am Mod, auf dem Stand von Version 1.8.11 des Spiels.",
+     "en": "Changes to the mod, up to date with version 1.8.11 of the game.",
+     "pl": "Zmiany w modzie, zgodne z wersją gry 1.8.11.",
+     "pt": "Mudanças no mod, em dia com a versão 1.8.11 do jogo.",
+     "ru": "Изменения в моде под версию игры 1.8.11.",
+     "vi": "Thay đổi trong bản mod, cập nhật theo phiên bản 1.8.11 của trò chơi.",
+     "zh": "模组更新日志，与游戏1.8.11版本同步。"
+    }
+   },
    {
     "version": 18,
     "juego": "1.8.10",
@@ -13365,12 +13718,27 @@
   ]
  },
  "mod-oficios_y_recados": {
-  "version": 18,
-  "huella": "944786843fab8752f242420f02ed98f791ddeadf2d9dabec1f049acdd5bf5612",
+  "version": 19,
+  "huella": "9e662eac84e47b91e8b57afbadb64f1fb5b08dc5a1e526375df97d95d21ceaf9",
   "archivos": [
    "data/mods/oficios_y_recados.pbm"
   ],
   "novedades": [
+   {
+    "version": 19,
+    "juego": "1.8.11",
+    "texto": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+    "textos": {
+     "es": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+     "de": "Änderungen am Mod, auf dem Stand von Version 1.8.11 des Spiels.",
+     "en": "Changes to the mod, up to date with version 1.8.11 of the game.",
+     "pl": "Zmiany w modzie, zgodne z wersją gry 1.8.11.",
+     "pt": "Mudanças no mod, em dia com a versão 1.8.11 do jogo.",
+     "ru": "Изменения в моде под версию игры 1.8.11.",
+     "vi": "Thay đổi trong bản mod, cập nhật theo phiên bản 1.8.11 của trò chơi.",
+     "zh": "模组更新日志，与游戏1.8.11版本同步。"
+    }
+   },
    {
     "version": 18,
     "juego": "1.8.10",
@@ -13540,12 +13908,27 @@
   ]
  },
  "mod-penas_altas": {
-  "version": 18,
-  "huella": "1cddac90ad94afe4e51d6fbe70e67a260e4518765893beab889aefd3b9f4d9d4",
+  "version": 19,
+  "huella": "bc71e88e3cfb6eb0c29a4ea5d6311420df5f5c34733396fe62d4ea318de7dd04",
   "archivos": [
    "data/mods/penas_altas.pbm"
   ],
   "novedades": [
+   {
+    "version": 19,
+    "juego": "1.8.11",
+    "texto": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+    "textos": {
+     "es": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+     "de": "Änderungen am Mod, auf dem Stand von Version 1.8.11 des Spiels.",
+     "en": "Changes to the mod, up to date with version 1.8.11 of the game.",
+     "pl": "Zmiany w modzie, zgodne z wersją gry 1.8.11.",
+     "pt": "Mudanças no mod, em dia com a versão 1.8.11 do jogo.",
+     "ru": "Изменения в моде под версию игры 1.8.11.",
+     "vi": "Thay đổi trong bản mod, cập nhật theo phiên bản 1.8.11 của trò chơi.",
+     "zh": "模组更新日志，与游戏1.8.11版本同步。"
+    }
+   },
    {
     "version": 18,
     "juego": "1.8.10",
@@ -13715,12 +14098,27 @@
   ]
  },
  "mod-valdeolmos": {
-  "version": 18,
-  "huella": "06f8f6fa4780b561959f9feade02a6a3be3f3ea015a80a8b1922a240c68eb683",
+  "version": 19,
+  "huella": "b2badad98983a7b620166d731f5f5f5e32203870a4a724dfd62d831f2fdc4539",
   "archivos": [
    "data/mods/valdeolmos.pbm"
   ],
   "novedades": [
+   {
+    "version": 19,
+    "juego": "1.8.11",
+    "texto": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+    "textos": {
+     "es": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+     "de": "Änderungen am Mod, auf dem Stand von Version 1.8.11 des Spiels.",
+     "en": "Changes to the mod, up to date with version 1.8.11 of the game.",
+     "pl": "Zmiany w modzie, zgodne z wersją gry 1.8.11.",
+     "pt": "Mudanças no mod, em dia com a versão 1.8.11 do jogo.",
+     "ru": "Изменения в моде под версию игры 1.8.11.",
+     "vi": "Thay đổi trong bản mod, cập nhật theo phiên bản 1.8.11 của trò chơi.",
+     "zh": "模组更新日志，与游戏1.8.11版本同步。"
+    }
+   },
    {
     "version": 18,
     "juego": "1.8.10",
@@ -14363,8 +14761,8 @@
   ]
  },
  "idioma-vi": {
-  "version": 23,
-  "huella": "54a58d92f4f64c42f73ce171fe1c599130276037c0cdc69fbbf8c3d5219a2a92",
+  "version": 24,
+  "huella": "b1edf28d9f629ded629e358c6080256ec2dc3ac6f11c0809954fe2ac17922de5",
   "archivos": [
    "data/idiomas/vi/idioma.json",
    "data/idiomas/vi/mando_teclas.json",
@@ -14378,6 +14776,21 @@
    "data/docs/teclas_vi.html"
   ],
   "novedades": [
+   {
+    "version": 24,
+    "juego": "1.8.11",
+    "texto": "Textos nuevos y corregidos, al día con la versión 1.8.11 del juego, y sus guías puestas al día.",
+    "textos": {
+     "es": "Textos nuevos y corregidos, al día con la versión 1.8.11 del juego, y sus guías puestas al día.",
+     "de": "Neue und verbesserte Texte, auf dem Stand von Version 1.8.11 des Spiels, und aktualisierte Anleitungen.",
+     "en": "New and corrected texts, up to date with version 1.8.11 of the game, and its guides brought up to date.",
+     "pl": "Nowe i poprawione teksty, zgodne z wersją gry 1.8.11, oraz zaktualizowane poradniki.",
+     "pt": "Textos novos e corrigidos, em dia com a versão 1.8.11 do jogo, e os seus guias atualizados.",
+     "ru": "Новые и исправленные тексты под версию игры 1.8.11 и обновлённые справки.",
+     "vi": "Văn bản mới và đã sửa, cập nhật theo phiên bản 1.8.11 của trò chơi, cùng các tài liệu hướng dẫn được cập nhật.",
+     "zh": "新增及修订文本，已同步至游戏1.8.11版本，附带最新指南。"
+    }
+   },
    {
     "version": 23,
     "juego": "1.8.10",
@@ -14573,8 +14986,8 @@
   ]
  },
  "sonidos-genny": {
-  "version": 13,
-  "huella": "73fb6af2810b0e544b70bbe401c07da6764f2c405f12599bbac7be5dff2396cd",
+  "version": 14,
+  "huella": "f5313babd114c3223b857af20c24725db04098ca268ae9005c98f128fd877b64",
   "archivos": [
    "data/sonidos/genny/CREDITOS.txt",
    "data/sonidos/genny/a_tiro_entra.flac",
@@ -14608,6 +15021,24 @@
    "data/sonidos/genny/amartillar.flac",
    "data/sonidos/genny/amb_campo.flac",
    "data/sonidos/genny/amb_ciudad.flac",
+   "data/sonidos/genny/amb_dentro_almacen.flac",
+   "data/sonidos/genny/amb_dentro_animales.flac",
+   "data/sonidos/genny/amb_dentro_armeria.flac",
+   "data/sonidos/genny/amb_dentro_autobuses.flac",
+   "data/sonidos/genny/amb_dentro_bar.flac",
+   "data/sonidos/genny/amb_dentro_casa.flac",
+   "data/sonidos/genny/amb_dentro_casino.flac",
+   "data/sonidos/genny/amb_dentro_cine.flac",
+   "data/sonidos/genny/amb_dentro_clinica.flac",
+   "data/sonidos/genny/amb_dentro_comedor.flac",
+   "data/sonidos/genny/amb_dentro_comisaria.flac",
+   "data/sonidos/genny/amb_dentro_gimnasio.flac",
+   "data/sonidos/genny/amb_dentro_hotel.flac",
+   "data/sonidos/genny/amb_dentro_lonja.flac",
+   "data/sonidos/genny/amb_dentro_oficina.flac",
+   "data/sonidos/genny/amb_dentro_terminal.flac",
+   "data/sonidos/genny/amb_dentro_tienda.flac",
+   "data/sonidos/genny/amb_dentro_tren.flac",
    "data/sonidos/genny/amb_industrial.flac",
    "data/sonidos/genny/amb_mar.flac",
    "data/sonidos/genny/amb_montana.flac",
@@ -14635,6 +15066,9 @@
    "data/sonidos/genny/amigo_entra.flac",
    "data/sonidos/genny/amigo_sale.flac",
    "data/sonidos/genny/anillos.flac",
+   "data/sonidos/genny/animal_respira.flac",
+   "data/sonidos/genny/animal_silbido.flac",
+   "data/sonidos/genny/animal_tripas.flac",
    "data/sonidos/genny/animo_baja.flac",
    "data/sonidos/genny/animo_sube.flac",
    "data/sonidos/genny/apagon.flac",
@@ -14720,9 +15154,11 @@
    "data/sonidos/genny/bordillo.flac",
    "data/sonidos/genny/brazada.flac",
    "data/sonidos/genny/buho.flac",
+   "data/sonidos/genny/bulto_flota.flac",
    "data/sonidos/genny/buscando.flac",
    "data/sonidos/genny/caballo_relincho.flac",
    "data/sonidos/genny/caballos_galope.flac",
+   "data/sonidos/genny/cabana_salon.flac",
    "data/sonidos/genny/cabo_amarre.flac",
    "data/sonidos/genny/cadenas_grua.flac",
    "data/sonidos/genny/caida_moto.flac",
@@ -14749,6 +15185,7 @@
    "data/sonidos/genny/carcel_ambiente.flac",
    "data/sonidos/genny/carga_cajas.flac",
    "data/sonidos/genny/carga_electrica.flac",
+   "data/sonidos/genny/caricia_animal.flac",
    "data/sonidos/genny/carraca.flac",
    "data/sonidos/genny/carrete.flac",
    "data/sonidos/genny/cartas.flac",
@@ -14770,8 +15207,12 @@
    "data/sonidos/genny/ceder_llaves.flac",
    "data/sonidos/genny/celda.flac",
    "data/sonidos/genny/cementerio.flac",
+   "data/sonidos/genny/cepillar_caballo.flac",
    "data/sonidos/genny/cepillo_monedas.flac",
    "data/sonidos/genny/cerdo.flac",
+   "data/sonidos/genny/cerradura_abre.flac",
+   "data/sonidos/genny/cerradura_pin.flac",
+   "data/sonidos/genny/cerradura_rota.flac",
    "data/sonidos/genny/cesta.flac",
    "data/sonidos/genny/chapa_martillo.flac",
    "data/sonidos/genny/charla.flac",
@@ -14785,6 +15226,7 @@
    "data/sonidos/genny/choque_pared.flac",
    "data/sonidos/genny/cinturon_abrochar.flac",
    "data/sonidos/genny/cinturon_quitar.flac",
+   "data/sonidos/genny/circuito_zumbido.flac",
    "data/sonidos/genny/cisterna.flac",
    "data/sonidos/genny/cita.flac",
    "data/sonidos/genny/citas_deslizar.flac",
@@ -14906,6 +15348,7 @@
    "data/sonidos/genny/estadio_ocasion_rival.flac",
    "data/sonidos/genny/estadio_pitos.flac",
    "data/sonidos/genny/estadio_publico.flac",
+   "data/sonidos/genny/estadio_silencio.flac",
    "data/sonidos/genny/estadio_tarjeta_rival.flac",
    "data/sonidos/genny/estanque_peces.flac",
    "data/sonidos/genny/estrella_baja.flac",
@@ -15044,6 +15487,7 @@
    "data/sonidos/genny/inspeccion.flac",
    "data/sonidos/genny/intermitente.flac",
    "data/sonidos/genny/intermitente_rapido.flac",
+   "data/sonidos/genny/interruptor_cuadro.flac",
    "data/sonidos/genny/jabali_grunido.flac",
    "data/sonidos/genny/jaula_mina.flac",
    "data/sonidos/genny/jornada.flac",
@@ -15064,6 +15508,7 @@
    "data/sonidos/genny/laser_tatuaje.flac",
    "data/sonidos/genny/lata_cierre.flac",
    "data/sonidos/genny/latido.flac",
+   "data/sonidos/genny/latido_soplo.flac",
    "data/sonidos/genny/lavado_coches.flac",
    "data/sonidos/genny/lavadora.flac",
    "data/sonidos/genny/levantarse.flac",
@@ -15128,7 +15573,9 @@
    "data/sonidos/genny/lugar_tienda.flac",
    "data/sonidos/genny/lugar_tranvia.flac",
    "data/sonidos/genny/lugar_tren.flac",
+   "data/sonidos/genny/luz_roja.flac",
    "data/sonidos/genny/manguera.flac",
+   "data/sonidos/genny/manualidades.flac",
    "data/sonidos/genny/maquillaje_brocha.flac",
    "data/sonidos/genny/maquinilla_pelo.flac",
    "data/sonidos/genny/mar_socorro.flac",
@@ -15225,10 +15672,12 @@
    "data/sonidos/genny/olisquear.flac",
    "data/sonidos/genny/opera_aria.flac",
    "data/sonidos/genny/orden_acompanantes.flac",
+   "data/sonidos/genny/ordenar_vaca.flac",
    "data/sonidos/genny/organo.flac",
    "data/sonidos/genny/oveja.flac",
    "data/sonidos/genny/pack.json",
    "data/sonidos/genny/paisano.flac",
+   "data/sonidos/genny/paja_comedero.flac",
    "data/sonidos/genny/pajaro.flac",
    "data/sonidos/genny/palada_mineral.flac",
    "data/sonidos/genny/panico.flac",
@@ -15292,6 +15741,7 @@
    "data/sonidos/genny/po_recuento.flac",
    "data/sonidos/genny/po_secreto.flac",
    "data/sonidos/genny/policia_perdida.flac",
+   "data/sonidos/genny/pollitos.flac",
    "data/sonidos/genny/portatil_abrir.flac",
    "data/sonidos/genny/portatil_arranque.flac",
    "data/sonidos/genny/portatil_bateria.flac",
@@ -15338,6 +15788,7 @@
    "data/sonidos/genny/radio_cambio.flac",
    "data/sonidos/genny/radio_pirata.flac",
    "data/sonidos/genny/radio_taller.flac",
+   "data/sonidos/genny/radiobaliza_mar.flac",
    "data/sonidos/genny/ralenti_sano.flac",
    "data/sonidos/genny/rampa_aviso.flac",
    "data/sonidos/genny/rampa_ferry.flac",
@@ -15442,6 +15893,11 @@
    "data/sonidos/genny/taller_cliente.flac",
    "data/sonidos/genny/taller_golpe.flac",
    "data/sonidos/genny/taller_listo.flac",
+   "data/sonidos/genny/tambor_grada.flac",
+   "data/sonidos/genny/tambor_guia.flac",
+   "data/sonidos/genny/tambor_redoble.flac",
+   "data/sonidos/genny/tambor_ronda.flac",
+   "data/sonidos/genny/tambor_turno.flac",
    "data/sonidos/genny/tarea_cancelada.flac",
    "data/sonidos/genny/tarea_desmarca.flac",
    "data/sonidos/genny/tarea_marca.flac",
@@ -15452,6 +15908,8 @@
    "data/sonidos/genny/telefono_taller.flac",
    "data/sonidos/genny/teletransporte.flac",
    "data/sonidos/genny/telon.flac",
+   "data/sonidos/genny/temblor.flac",
+   "data/sonidos/genny/temblor_aviso.flac",
    "data/sonidos/genny/temporada_fin.flac",
    "data/sonidos/genny/temporal_ola.flac",
    "data/sonidos/genny/tenis_bote.flac",
@@ -15519,6 +15977,8 @@
    "data/sonidos/genny/trato.flac",
    "data/sonidos/genny/tren.flac",
    "data/sonidos/genny/tren_cruza.flac",
+   "data/sonidos/genny/tren_pasa.flac",
+   "data/sonidos/genny/tren_ralenti.flac",
    "data/sonidos/genny/tren_silbato.flac",
    "data/sonidos/genny/truco_accion.flac",
    "data/sonidos/genny/truco_activar.flac",
@@ -15554,6 +16014,21 @@
    "data/sonidos/genny/zurcir_ropa.flac"
   ],
   "novedades": [
+   {
+    "version": 14,
+    "juego": "1.8.11",
+    "texto": "Sonidos nuevos o cambiados, al día con la versión 1.8.11 del juego.",
+    "textos": {
+     "es": "Sonidos nuevos o cambiados, al día con la versión 1.8.11 del juego.",
+     "de": "Neue oder geänderte Geräusche, auf dem Stand von Version 1.8.11 des Spiels.",
+     "en": "New or changed sounds, up to date with version 1.8.11 of the game.",
+     "pl": "Nowe albo zmienione dźwięki, zgodne z wersją gry 1.8.11.",
+     "pt": "Sons novos ou alterados, em dia com a versão 1.8.11 do jogo.",
+     "ru": "Новые или изменённые звуки под версию игры 1.8.11.",
+     "vi": "Âm thanh mới hoặc đã thay đổi, cập nhật theo phiên bản 1.8.11 của trò chơi.",
+     "zh": "新增或调整的音效，已与游戏1.8.11版本同步。"
+    }
+   },
    {
     "version": 13,
     "juego": "1.8.10",
@@ -15709,8 +16184,8 @@
   ]
  },
  "idioma-pt": {
-  "version": 22,
-  "huella": "f2b671a2418866b3df1b0a426c41544be70ee3c5ce0416cb338dcd9e07abdcfb",
+  "version": 23,
+  "huella": "0b05aae9125c397597f1b9a01316d053e31bb57a0be707410311c36523be26d0",
   "archivos": [
    "data/idiomas/pt/idioma.json",
    "data/idiomas/pt/mando_teclas.json",
@@ -15723,6 +16198,21 @@
    "data/docs/teclas_pt.html"
   ],
   "novedades": [
+   {
+    "version": 23,
+    "juego": "1.8.11",
+    "texto": "Textos nuevos y corregidos, al día con la versión 1.8.11 del juego, y sus guías puestas al día.",
+    "textos": {
+     "es": "Textos nuevos y corregidos, al día con la versión 1.8.11 del juego, y sus guías puestas al día.",
+     "de": "Neue und verbesserte Texte, auf dem Stand von Version 1.8.11 des Spiels, und aktualisierte Anleitungen.",
+     "en": "New and corrected texts, up to date with version 1.8.11 of the game, and its guides brought up to date.",
+     "pl": "Nowe i poprawione teksty, zgodne z wersją gry 1.8.11, oraz zaktualizowane poradniki.",
+     "pt": "Textos novos e corrigidos, em dia com a versão 1.8.11 do jogo, e os seus guias atualizados.",
+     "ru": "Новые и исправленные тексты под версию игры 1.8.11 и обновлённые справки.",
+     "vi": "Văn bản mới và đã sửa, cập nhật theo phiên bản 1.8.11 của trò chơi, cùng các tài liệu hướng dẫn được cập nhật.",
+     "zh": "新增及修订文本，已同步至游戏1.8.11版本，附带最新指南。"
+    }
+   },
    {
     "version": 22,
     "juego": "1.8.10",
@@ -15918,12 +16408,27 @@
   ]
  },
  "mod-el_diablo": {
-  "version": 11,
-  "huella": "9bc2aac8585b92084242e44e885dc16c7d40a71631886dfdea1276d8f81dcf31",
+  "version": 12,
+  "huella": "dea785be8c4abe32893fbd8fc1fde034f98d0c463621362a946d09e239e2f4b3",
   "archivos": [
    "data/mods/el_diablo.pbm"
   ],
   "novedades": [
+   {
+    "version": 12,
+    "juego": "1.8.11",
+    "texto": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+    "textos": {
+     "es": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+     "de": "Änderungen am Mod, auf dem Stand von Version 1.8.11 des Spiels.",
+     "en": "Changes to the mod, up to date with version 1.8.11 of the game.",
+     "pl": "Zmiany w modzie, zgodne z wersją gry 1.8.11.",
+     "pt": "Mudanças no mod, em dia com a versão 1.8.11 do jogo.",
+     "ru": "Изменения в моде под версию игры 1.8.11.",
+     "vi": "Thay đổi trong bản mod, cập nhật theo phiên bản 1.8.11 của trò chơi.",
+     "zh": "模组更新日志，与游戏1.8.11版本同步。"
+    }
+   },
    {
     "version": 11,
     "juego": "1.8.10",
@@ -16041,8 +16546,8 @@
   ]
  },
  "idioma-ru": {
-  "version": 22,
-  "huella": "9dd73647cce6bf54d39a001ec37b30f48b7814d84a29bc050630359115625885",
+  "version": 23,
+  "huella": "96558c6f60338f0f7b4e7e3fbeff2d8801c022ed80234eec3bc9068d39990aba",
   "archivos": [
    "data/idiomas/ru/idioma.json",
    "data/idiomas/ru/mando_teclas.json",
@@ -16052,6 +16557,21 @@
    "data/docs/teclas_ru.html"
   ],
   "novedades": [
+   {
+    "version": 23,
+    "juego": "1.8.11",
+    "texto": "Textos nuevos y corregidos, al día con la versión 1.8.11 del juego, y sus guías puestas al día.",
+    "textos": {
+     "es": "Textos nuevos y corregidos, al día con la versión 1.8.11 del juego, y sus guías puestas al día.",
+     "de": "Neue und verbesserte Texte, auf dem Stand von Version 1.8.11 des Spiels, und aktualisierte Anleitungen.",
+     "en": "New and corrected texts, up to date with version 1.8.11 of the game, and its guides brought up to date.",
+     "pl": "Nowe i poprawione teksty, zgodne z wersją gry 1.8.11, oraz zaktualizowane poradniki.",
+     "pt": "Textos novos e corrigidos, em dia com a versão 1.8.11 do jogo, e os seus guias atualizados.",
+     "ru": "Новые и исправленные тексты под версию игры 1.8.11 и обновлённые справки.",
+     "vi": "Văn bản mới và đã sửa, cập nhật theo phiên bản 1.8.11 của trò chơi, cùng các tài liệu hướng dẫn được cập nhật.",
+     "zh": "新增及修订文本，已同步至游戏1.8.11版本，附带最新指南。"
+    }
+   },
    {
     "version": 22,
     "juego": "1.8.10",
@@ -16234,8 +16754,8 @@
   ]
  },
  "idioma-pl": {
-  "version": 16,
-  "huella": "af115676a9b91e8aeff908ca62c3069366a5ec9926ded63ff909c06cba12d8b9",
+  "version": 17,
+  "huella": "d903d611c32e6b9fe85822db9284501e51749d9e2703535317d12474edf2af2b",
   "archivos": [
    "data/idiomas/pl/idioma.json",
    "data/idiomas/pl/mando_teclas.json",
@@ -16248,6 +16768,21 @@
    "data/docs/teclas_pl.html"
   ],
   "novedades": [
+   {
+    "version": 17,
+    "juego": "1.8.11",
+    "texto": "Textos nuevos y corregidos, al día con la versión 1.8.11 del juego, y sus guías puestas al día.",
+    "textos": {
+     "es": "Textos nuevos y corregidos, al día con la versión 1.8.11 del juego, y sus guías puestas al día.",
+     "de": "Neue und verbesserte Texte, auf dem Stand von Version 1.8.11 des Spiels, und aktualisierte Anleitungen.",
+     "en": "New and corrected texts, up to date with version 1.8.11 of the game, and its guides brought up to date.",
+     "pl": "Nowe i poprawione teksty, zgodne z wersją gry 1.8.11, oraz zaktualizowane poradniki.",
+     "pt": "Textos novos e corrigidos, em dia com a versão 1.8.11 do jogo, e os seus guias atualizados.",
+     "ru": "Новые и исправленные тексты под версию игры 1.8.11 и обновлённые справки.",
+     "vi": "Văn bản mới và đã sửa, cập nhật theo phiên bản 1.8.11 của trò chơi, cùng các tài liệu hướng dẫn được cập nhật.",
+     "zh": "新增及修订文本，已同步至游戏1.8.11版本，附带最新指南。"
+    }
+   },
    {
     "version": 16,
     "juego": "1.8.10",
@@ -19725,12 +20260,27 @@
   ]
  },
  "mod-rocaviva": {
-  "version": 10,
-  "huella": "e76506ba2dc8dc9d8234ed46090f7d2087fadd83b232e36488bb78e44eb645ef",
+  "version": 11,
+  "huella": "925887086a1ed2a5c9c6c8696f80667b15a4e2dda51e62b9df676d3fb2ed9f04",
   "archivos": [
    "data/mods/rocaviva.pbm"
   ],
   "novedades": [
+   {
+    "version": 11,
+    "juego": "1.8.11",
+    "texto": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+    "textos": {
+     "es": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+     "de": "Änderungen am Mod, auf dem Stand von Version 1.8.11 des Spiels.",
+     "en": "Changes to the mod, up to date with version 1.8.11 of the game.",
+     "pl": "Zmiany w modzie, zgodne z wersją gry 1.8.11.",
+     "pt": "Mudanças no mod, em dia com a versão 1.8.11 do jogo.",
+     "ru": "Изменения в моде под версию игры 1.8.11.",
+     "vi": "Thay đổi trong bản mod, cập nhật theo phiên bản 1.8.11 của trò chơi.",
+     "zh": "模组更新日志，与游戏1.8.11版本同步。"
+    }
+   },
    {
     "version": 10,
     "juego": "1.8.10",
@@ -19874,12 +20424,27 @@
   ]
  },
  "mod-new_calder": {
-  "version": 9,
-  "huella": "02ad3959187e00b06c0618438a4c63854be0bae8732dca50554ec4beef138bb7",
+  "version": 10,
+  "huella": "66265db8dca2d6be1272b6a959cbecf30072471e7e10988f72d38639f452f0b9",
   "archivos": [
    "data/mods/new_calder.pbm"
   ],
   "novedades": [
+   {
+    "version": 10,
+    "juego": "1.8.11",
+    "texto": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+    "textos": {
+     "es": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+     "de": "Änderungen am Mod, auf dem Stand von Version 1.8.11 des Spiels.",
+     "en": "Changes to the mod, up to date with version 1.8.11 of the game.",
+     "pl": "Zmiany w modzie, zgodne z wersją gry 1.8.11.",
+     "pt": "Mudanças no mod, em dia com a versão 1.8.11 do jogo.",
+     "ru": "Изменения в моде под версию игры 1.8.11.",
+     "vi": "Thay đổi trong bản mod, cập nhật theo phiên bản 1.8.11 của trò chơi.",
+     "zh": "模组更新日志，与游戏1.8.11版本同步。"
+    }
+   },
    {
     "version": 9,
     "juego": "1.8.10",
@@ -21607,8 +22172,8 @@
   ]
  },
  "sonidos-modelado-fisico": {
-  "version": 8,
-  "huella": "50c805e6a7faf9ace3e76833ff6e0269a0d25639d241e3296f094b091c31077d",
+  "version": 9,
+  "huella": "5cfd1f7784ba3c310ea93dd150cb0b1fea227ca4fc9fa820b05c5aaf13282c08",
   "archivos": [
    "data/sonidos/modelado_fisico/CREDITOS.txt",
    "data/sonidos/modelado_fisico/a_tiro_entra.flac",
@@ -21642,6 +22207,24 @@
    "data/sonidos/modelado_fisico/amartillar.flac",
    "data/sonidos/modelado_fisico/amb_campo.flac",
    "data/sonidos/modelado_fisico/amb_ciudad.flac",
+   "data/sonidos/modelado_fisico/amb_dentro_almacen.flac",
+   "data/sonidos/modelado_fisico/amb_dentro_animales.flac",
+   "data/sonidos/modelado_fisico/amb_dentro_armeria.flac",
+   "data/sonidos/modelado_fisico/amb_dentro_autobuses.flac",
+   "data/sonidos/modelado_fisico/amb_dentro_bar.flac",
+   "data/sonidos/modelado_fisico/amb_dentro_casa.flac",
+   "data/sonidos/modelado_fisico/amb_dentro_casino.flac",
+   "data/sonidos/modelado_fisico/amb_dentro_cine.flac",
+   "data/sonidos/modelado_fisico/amb_dentro_clinica.flac",
+   "data/sonidos/modelado_fisico/amb_dentro_comedor.flac",
+   "data/sonidos/modelado_fisico/amb_dentro_comisaria.flac",
+   "data/sonidos/modelado_fisico/amb_dentro_gimnasio.flac",
+   "data/sonidos/modelado_fisico/amb_dentro_hotel.flac",
+   "data/sonidos/modelado_fisico/amb_dentro_lonja.flac",
+   "data/sonidos/modelado_fisico/amb_dentro_oficina.flac",
+   "data/sonidos/modelado_fisico/amb_dentro_terminal.flac",
+   "data/sonidos/modelado_fisico/amb_dentro_tienda.flac",
+   "data/sonidos/modelado_fisico/amb_dentro_tren.flac",
    "data/sonidos/modelado_fisico/amb_industrial.flac",
    "data/sonidos/modelado_fisico/amb_mar.flac",
    "data/sonidos/modelado_fisico/amb_montana.flac",
@@ -21669,6 +22252,9 @@
    "data/sonidos/modelado_fisico/amigo_entra.flac",
    "data/sonidos/modelado_fisico/amigo_sale.flac",
    "data/sonidos/modelado_fisico/anillos.flac",
+   "data/sonidos/modelado_fisico/animal_respira.flac",
+   "data/sonidos/modelado_fisico/animal_silbido.flac",
+   "data/sonidos/modelado_fisico/animal_tripas.flac",
    "data/sonidos/modelado_fisico/animo_baja.flac",
    "data/sonidos/modelado_fisico/animo_sube.flac",
    "data/sonidos/modelado_fisico/apagon.flac",
@@ -21754,9 +22340,11 @@
    "data/sonidos/modelado_fisico/bordillo.flac",
    "data/sonidos/modelado_fisico/brazada.flac",
    "data/sonidos/modelado_fisico/buho.flac",
+   "data/sonidos/modelado_fisico/bulto_flota.flac",
    "data/sonidos/modelado_fisico/buscando.flac",
    "data/sonidos/modelado_fisico/caballo_relincho.flac",
    "data/sonidos/modelado_fisico/caballos_galope.flac",
+   "data/sonidos/modelado_fisico/cabana_salon.flac",
    "data/sonidos/modelado_fisico/cabo_amarre.flac",
    "data/sonidos/modelado_fisico/cadenas_grua.flac",
    "data/sonidos/modelado_fisico/caida_moto.flac",
@@ -21783,6 +22371,7 @@
    "data/sonidos/modelado_fisico/carcel_ambiente.flac",
    "data/sonidos/modelado_fisico/carga_cajas.flac",
    "data/sonidos/modelado_fisico/carga_electrica.flac",
+   "data/sonidos/modelado_fisico/caricia_animal.flac",
    "data/sonidos/modelado_fisico/carraca.flac",
    "data/sonidos/modelado_fisico/carrete.flac",
    "data/sonidos/modelado_fisico/cartas.flac",
@@ -21804,8 +22393,12 @@
    "data/sonidos/modelado_fisico/ceder_llaves.flac",
    "data/sonidos/modelado_fisico/celda.flac",
    "data/sonidos/modelado_fisico/cementerio.flac",
+   "data/sonidos/modelado_fisico/cepillar_caballo.flac",
    "data/sonidos/modelado_fisico/cepillo_monedas.flac",
    "data/sonidos/modelado_fisico/cerdo.flac",
+   "data/sonidos/modelado_fisico/cerradura_abre.flac",
+   "data/sonidos/modelado_fisico/cerradura_pin.flac",
+   "data/sonidos/modelado_fisico/cerradura_rota.flac",
    "data/sonidos/modelado_fisico/cesta.flac",
    "data/sonidos/modelado_fisico/chapa_martillo.flac",
    "data/sonidos/modelado_fisico/charla.flac",
@@ -21819,6 +22412,7 @@
    "data/sonidos/modelado_fisico/choque_pared.flac",
    "data/sonidos/modelado_fisico/cinturon_abrochar.flac",
    "data/sonidos/modelado_fisico/cinturon_quitar.flac",
+   "data/sonidos/modelado_fisico/circuito_zumbido.flac",
    "data/sonidos/modelado_fisico/cisterna.flac",
    "data/sonidos/modelado_fisico/cita.flac",
    "data/sonidos/modelado_fisico/citas_deslizar.flac",
@@ -21964,6 +22558,7 @@
    "data/sonidos/modelado_fisico/estadio_ocasion_rival.flac",
    "data/sonidos/modelado_fisico/estadio_pitos.flac",
    "data/sonidos/modelado_fisico/estadio_publico.flac",
+   "data/sonidos/modelado_fisico/estadio_silencio.flac",
    "data/sonidos/modelado_fisico/estadio_tarjeta_rival.flac",
    "data/sonidos/modelado_fisico/estanque_peces.flac",
    "data/sonidos/modelado_fisico/estrella_baja.flac",
@@ -22104,6 +22699,7 @@
    "data/sonidos/modelado_fisico/inspeccion.flac",
    "data/sonidos/modelado_fisico/intermitente.flac",
    "data/sonidos/modelado_fisico/intermitente_rapido.flac",
+   "data/sonidos/modelado_fisico/interruptor_cuadro.flac",
    "data/sonidos/modelado_fisico/jabali_grunido.flac",
    "data/sonidos/modelado_fisico/jaula_mina.flac",
    "data/sonidos/modelado_fisico/jornada.flac",
@@ -22124,6 +22720,7 @@
    "data/sonidos/modelado_fisico/laser_tatuaje.flac",
    "data/sonidos/modelado_fisico/lata_cierre.flac",
    "data/sonidos/modelado_fisico/latido.flac",
+   "data/sonidos/modelado_fisico/latido_soplo.flac",
    "data/sonidos/modelado_fisico/lavado_coches.flac",
    "data/sonidos/modelado_fisico/lavadora.flac",
    "data/sonidos/modelado_fisico/levantarse.flac",
@@ -22188,7 +22785,9 @@
    "data/sonidos/modelado_fisico/lugar_tienda.flac",
    "data/sonidos/modelado_fisico/lugar_tranvia.flac",
    "data/sonidos/modelado_fisico/lugar_tren.flac",
+   "data/sonidos/modelado_fisico/luz_roja.flac",
    "data/sonidos/modelado_fisico/manguera.flac",
+   "data/sonidos/modelado_fisico/manualidades.flac",
    "data/sonidos/modelado_fisico/maquillaje_brocha.flac",
    "data/sonidos/modelado_fisico/maquinilla_pelo.flac",
    "data/sonidos/modelado_fisico/mar_socorro.flac",
@@ -22285,10 +22884,12 @@
    "data/sonidos/modelado_fisico/olisquear.flac",
    "data/sonidos/modelado_fisico/opera_aria.flac",
    "data/sonidos/modelado_fisico/orden_acompanantes.flac",
+   "data/sonidos/modelado_fisico/ordenar_vaca.flac",
    "data/sonidos/modelado_fisico/organo.flac",
    "data/sonidos/modelado_fisico/oveja.flac",
    "data/sonidos/modelado_fisico/pack.json",
    "data/sonidos/modelado_fisico/paisano.flac",
+   "data/sonidos/modelado_fisico/paja_comedero.flac",
    "data/sonidos/modelado_fisico/pajaro.flac",
    "data/sonidos/modelado_fisico/palada_mineral.flac",
    "data/sonidos/modelado_fisico/panico.flac",
@@ -22358,6 +22959,7 @@
    "data/sonidos/modelado_fisico/po_recuento.flac",
    "data/sonidos/modelado_fisico/po_secreto.flac",
    "data/sonidos/modelado_fisico/policia_perdida.flac",
+   "data/sonidos/modelado_fisico/pollitos.flac",
    "data/sonidos/modelado_fisico/portatil_abrir.flac",
    "data/sonidos/modelado_fisico/portatil_arranque.flac",
    "data/sonidos/modelado_fisico/portatil_bateria.flac",
@@ -22404,6 +23006,7 @@
    "data/sonidos/modelado_fisico/radio_cambio.flac",
    "data/sonidos/modelado_fisico/radio_pirata.flac",
    "data/sonidos/modelado_fisico/radio_taller.flac",
+   "data/sonidos/modelado_fisico/radiobaliza_mar.flac",
    "data/sonidos/modelado_fisico/ralenti_sano.flac",
    "data/sonidos/modelado_fisico/rampa_aviso.flac",
    "data/sonidos/modelado_fisico/rampa_ferry.flac",
@@ -22508,6 +23111,11 @@
    "data/sonidos/modelado_fisico/taller_cliente.flac",
    "data/sonidos/modelado_fisico/taller_golpe.flac",
    "data/sonidos/modelado_fisico/taller_listo.flac",
+   "data/sonidos/modelado_fisico/tambor_grada.flac",
+   "data/sonidos/modelado_fisico/tambor_guia.flac",
+   "data/sonidos/modelado_fisico/tambor_redoble.flac",
+   "data/sonidos/modelado_fisico/tambor_ronda.flac",
+   "data/sonidos/modelado_fisico/tambor_turno.flac",
    "data/sonidos/modelado_fisico/tarea_cancelada.flac",
    "data/sonidos/modelado_fisico/tarea_desmarca.flac",
    "data/sonidos/modelado_fisico/tarea_marca.flac",
@@ -22518,6 +23126,8 @@
    "data/sonidos/modelado_fisico/telefono_taller.flac",
    "data/sonidos/modelado_fisico/teletransporte.flac",
    "data/sonidos/modelado_fisico/telon.flac",
+   "data/sonidos/modelado_fisico/temblor.flac",
+   "data/sonidos/modelado_fisico/temblor_aviso.flac",
    "data/sonidos/modelado_fisico/temporada_fin.flac",
    "data/sonidos/modelado_fisico/temporal_ola.flac",
    "data/sonidos/modelado_fisico/tenis_bote.flac",
@@ -22585,6 +23195,8 @@
    "data/sonidos/modelado_fisico/trato.flac",
    "data/sonidos/modelado_fisico/tren.flac",
    "data/sonidos/modelado_fisico/tren_cruza.flac",
+   "data/sonidos/modelado_fisico/tren_pasa.flac",
+   "data/sonidos/modelado_fisico/tren_ralenti.flac",
    "data/sonidos/modelado_fisico/tren_silbato.flac",
    "data/sonidos/modelado_fisico/truco_accion.flac",
    "data/sonidos/modelado_fisico/truco_activar.flac",
@@ -22643,6 +23255,9 @@
    "data/sonidos/modelado_fisico/tomas/cristal/cristal_1.flac",
    "data/sonidos/modelado_fisico/tomas/cristal/cristal_2.flac",
    "data/sonidos/modelado_fisico/tomas/cristal/cristal_3.flac",
+   "data/sonidos/modelado_fisico/tomas/disparo_corredera/disparo_corredera_1.flac",
+   "data/sonidos/modelado_fisico/tomas/disparo_corredera/disparo_corredera_2.flac",
+   "data/sonidos/modelado_fisico/tomas/disparo_corredera/disparo_corredera_3.flac",
    "data/sonidos/modelado_fisico/tomas/disparo_escopeta/disparo_escopeta_1.flac",
    "data/sonidos/modelado_fisico/tomas/disparo_escopeta/disparo_escopeta_2.flac",
    "data/sonidos/modelado_fisico/tomas/disparo_escopeta/disparo_escopeta_3.flac",
@@ -22652,6 +23267,9 @@
    "data/sonidos/modelado_fisico/tomas/disparo_nc_tambor/disparo_nc_tambor_1.flac",
    "data/sonidos/modelado_fisico/tomas/disparo_nc_tambor/disparo_nc_tambor_2.flac",
    "data/sonidos/modelado_fisico/tomas/disparo_nc_tambor/disparo_nc_tambor_3.flac",
+   "data/sonidos/modelado_fisico/tomas/disparo_palanca/disparo_palanca_1.flac",
+   "data/sonidos/modelado_fisico/tomas/disparo_palanca/disparo_palanca_2.flac",
+   "data/sonidos/modelado_fisico/tomas/disparo_palanca/disparo_palanca_3.flac",
    "data/sonidos/modelado_fisico/tomas/disparo_pistola/disparo_pistola_1.flac",
    "data/sonidos/modelado_fisico/tomas/disparo_pistola/disparo_pistola_2.flac",
    "data/sonidos/modelado_fisico/tomas/disparo_pistola/disparo_pistola_3.flac",
@@ -22813,6 +23431,21 @@
   ],
   "novedades": [
    {
+    "version": 9,
+    "juego": "1.8.11",
+    "texto": "Sonidos nuevos o cambiados, al día con la versión 1.8.11 del juego.",
+    "textos": {
+     "es": "Sonidos nuevos o cambiados, al día con la versión 1.8.11 del juego.",
+     "de": "Neue oder geänderte Geräusche, auf dem Stand von Version 1.8.11 des Spiels.",
+     "en": "New or changed sounds, up to date with version 1.8.11 of the game.",
+     "pl": "Nowe albo zmienione dźwięki, zgodne z wersją gry 1.8.11.",
+     "pt": "Sons novos ou alterados, em dia com a versão 1.8.11 do jogo.",
+     "ru": "Новые или изменённые звуки под версию игры 1.8.11.",
+     "vi": "Âm thanh mới hoặc đã thay đổi, cập nhật theo phiên bản 1.8.11 của trò chơi.",
+     "zh": "新增或调整的音效，已与游戏1.8.11版本同步。"
+    }
+   },
+   {
     "version": 8,
     "juego": "1.8.10",
     "texto": "Sonidos nuevos o cambiados, al día con la versión 1.8.10 del juego.",
@@ -22928,8 +23561,8 @@
   ]
  },
  "idioma-zh": {
-  "version": 11,
-  "huella": "c0a7012b728a0e2889a1090ee94d242ac1d74ba12b51468c868f877ce877ce6a",
+  "version": 12,
+  "huella": "83a3be77b07fbc5ac4be157e4d8cc4dd7c5db53c704878ca61c6c2874dc2b7bc",
   "archivos": [
    "data/idiomas/zh/idioma.json",
    "data/idiomas/zh/mando_teclas.json",
@@ -22943,6 +23576,21 @@
    "data/docs/teclas_zh.html"
   ],
   "novedades": [
+   {
+    "version": 12,
+    "juego": "1.8.11",
+    "texto": "Textos nuevos y corregidos, al día con la versión 1.8.11 del juego, y sus guías puestas al día.",
+    "textos": {
+     "es": "Textos nuevos y corregidos, al día con la versión 1.8.11 del juego, y sus guías puestas al día.",
+     "de": "Neue und verbesserte Texte, auf dem Stand von Version 1.8.11 des Spiels, und aktualisierte Anleitungen.",
+     "en": "New and corrected texts, up to date with version 1.8.11 of the game, and its guides brought up to date.",
+     "pl": "Nowe i poprawione teksty, zgodne z wersją gry 1.8.11, oraz zaktualizowane poradniki.",
+     "pt": "Textos novos e corrigidos, em dia com a versão 1.8.11 do jogo, e os seus guias atualizados.",
+     "ru": "Новые и исправленные тексты под версию игры 1.8.11 и обновлённые справки.",
+     "vi": "Văn bản mới và đã sửa, cập nhật theo phiên bản 1.8.11 của trò chơi, cùng các tài liệu hướng dẫn được cập nhật.",
+     "zh": "新增及修订文本，已同步至游戏1.8.11版本，附带最新指南。"
+    }
+   },
    {
     "version": 11,
     "juego": "1.8.10",
@@ -23102,8 +23750,8 @@
   ]
  },
  "sonidos-alquimia": {
-  "version": 5,
-  "huella": "3c04d547b16f1f2283890ff87b2b217e0c9e870512d11160e4611f37da35fd52",
+  "version": 6,
+  "huella": "f708a64f6afc28e38cc082f582f7465b9615602cd4ee739410d0df20bb899432",
   "archivos": [
    "data/sonidos/alquimia/CREDITOS.txt",
    "data/sonidos/alquimia/a_tiro_entra.flac",
@@ -23137,6 +23785,24 @@
    "data/sonidos/alquimia/amartillar.flac",
    "data/sonidos/alquimia/amb_campo.flac",
    "data/sonidos/alquimia/amb_ciudad.flac",
+   "data/sonidos/alquimia/amb_dentro_almacen.flac",
+   "data/sonidos/alquimia/amb_dentro_animales.flac",
+   "data/sonidos/alquimia/amb_dentro_armeria.flac",
+   "data/sonidos/alquimia/amb_dentro_autobuses.flac",
+   "data/sonidos/alquimia/amb_dentro_bar.flac",
+   "data/sonidos/alquimia/amb_dentro_casa.flac",
+   "data/sonidos/alquimia/amb_dentro_casino.flac",
+   "data/sonidos/alquimia/amb_dentro_cine.flac",
+   "data/sonidos/alquimia/amb_dentro_clinica.flac",
+   "data/sonidos/alquimia/amb_dentro_comedor.flac",
+   "data/sonidos/alquimia/amb_dentro_comisaria.flac",
+   "data/sonidos/alquimia/amb_dentro_gimnasio.flac",
+   "data/sonidos/alquimia/amb_dentro_hotel.flac",
+   "data/sonidos/alquimia/amb_dentro_lonja.flac",
+   "data/sonidos/alquimia/amb_dentro_oficina.flac",
+   "data/sonidos/alquimia/amb_dentro_terminal.flac",
+   "data/sonidos/alquimia/amb_dentro_tienda.flac",
+   "data/sonidos/alquimia/amb_dentro_tren.flac",
    "data/sonidos/alquimia/amb_industrial.flac",
    "data/sonidos/alquimia/amb_mar.flac",
    "data/sonidos/alquimia/amb_montana.flac",
@@ -23164,6 +23830,9 @@
    "data/sonidos/alquimia/amigo_entra.flac",
    "data/sonidos/alquimia/amigo_sale.flac",
    "data/sonidos/alquimia/anillos.flac",
+   "data/sonidos/alquimia/animal_respira.flac",
+   "data/sonidos/alquimia/animal_silbido.flac",
+   "data/sonidos/alquimia/animal_tripas.flac",
    "data/sonidos/alquimia/animo_baja.flac",
    "data/sonidos/alquimia/animo_sube.flac",
    "data/sonidos/alquimia/apagon.flac",
@@ -23249,9 +23918,11 @@
    "data/sonidos/alquimia/bordillo.flac",
    "data/sonidos/alquimia/brazada.flac",
    "data/sonidos/alquimia/buho.flac",
+   "data/sonidos/alquimia/bulto_flota.flac",
    "data/sonidos/alquimia/buscando.flac",
    "data/sonidos/alquimia/caballo_relincho.flac",
    "data/sonidos/alquimia/caballos_galope.flac",
+   "data/sonidos/alquimia/cabana_salon.flac",
    "data/sonidos/alquimia/cabo_amarre.flac",
    "data/sonidos/alquimia/cadenas_grua.flac",
    "data/sonidos/alquimia/caida_moto.flac",
@@ -23278,6 +23949,7 @@
    "data/sonidos/alquimia/carcel_ambiente.flac",
    "data/sonidos/alquimia/carga_cajas.flac",
    "data/sonidos/alquimia/carga_electrica.flac",
+   "data/sonidos/alquimia/caricia_animal.flac",
    "data/sonidos/alquimia/carraca.flac",
    "data/sonidos/alquimia/carrete.flac",
    "data/sonidos/alquimia/cartas.flac",
@@ -23299,8 +23971,12 @@
    "data/sonidos/alquimia/ceder_llaves.flac",
    "data/sonidos/alquimia/celda.flac",
    "data/sonidos/alquimia/cementerio.flac",
+   "data/sonidos/alquimia/cepillar_caballo.flac",
    "data/sonidos/alquimia/cepillo_monedas.flac",
    "data/sonidos/alquimia/cerdo.flac",
+   "data/sonidos/alquimia/cerradura_abre.flac",
+   "data/sonidos/alquimia/cerradura_pin.flac",
+   "data/sonidos/alquimia/cerradura_rota.flac",
    "data/sonidos/alquimia/cesta.flac",
    "data/sonidos/alquimia/chapa_martillo.flac",
    "data/sonidos/alquimia/charla.flac",
@@ -23314,6 +23990,7 @@
    "data/sonidos/alquimia/choque_pared.flac",
    "data/sonidos/alquimia/cinturon_abrochar.flac",
    "data/sonidos/alquimia/cinturon_quitar.flac",
+   "data/sonidos/alquimia/circuito_zumbido.flac",
    "data/sonidos/alquimia/cisterna.flac",
    "data/sonidos/alquimia/cita.flac",
    "data/sonidos/alquimia/citas_deslizar.flac",
@@ -23477,6 +24154,7 @@
    "data/sonidos/alquimia/estadio_ocasion_rival.flac",
    "data/sonidos/alquimia/estadio_pitos.flac",
    "data/sonidos/alquimia/estadio_publico.flac",
+   "data/sonidos/alquimia/estadio_silencio.flac",
    "data/sonidos/alquimia/estadio_tarjeta_rival.flac",
    "data/sonidos/alquimia/estanque_peces.flac",
    "data/sonidos/alquimia/estrella_baja.flac",
@@ -23617,6 +24295,7 @@
    "data/sonidos/alquimia/inspeccion.flac",
    "data/sonidos/alquimia/intermitente.flac",
    "data/sonidos/alquimia/intermitente_rapido.flac",
+   "data/sonidos/alquimia/interruptor_cuadro.flac",
    "data/sonidos/alquimia/jabali_grunido.flac",
    "data/sonidos/alquimia/jaula_mina.flac",
    "data/sonidos/alquimia/jornada.flac",
@@ -23639,6 +24318,7 @@
    "data/sonidos/alquimia/laser_tatuaje.flac",
    "data/sonidos/alquimia/lata_cierre.flac",
    "data/sonidos/alquimia/latido.flac",
+   "data/sonidos/alquimia/latido_soplo.flac",
    "data/sonidos/alquimia/lavado_coches.flac",
    "data/sonidos/alquimia/lavadora.flac",
    "data/sonidos/alquimia/levantarse.flac",
@@ -23703,7 +24383,9 @@
    "data/sonidos/alquimia/lugar_tienda.flac",
    "data/sonidos/alquimia/lugar_tranvia.flac",
    "data/sonidos/alquimia/lugar_tren.flac",
+   "data/sonidos/alquimia/luz_roja.flac",
    "data/sonidos/alquimia/manguera.flac",
+   "data/sonidos/alquimia/manualidades.flac",
    "data/sonidos/alquimia/maquillaje_brocha.flac",
    "data/sonidos/alquimia/maquinilla_pelo.flac",
    "data/sonidos/alquimia/mar_socorro.flac",
@@ -23800,10 +24482,12 @@
    "data/sonidos/alquimia/olisquear.flac",
    "data/sonidos/alquimia/opera_aria.flac",
    "data/sonidos/alquimia/orden_acompanantes.flac",
+   "data/sonidos/alquimia/ordenar_vaca.flac",
    "data/sonidos/alquimia/organo.flac",
    "data/sonidos/alquimia/oveja.flac",
    "data/sonidos/alquimia/pack.json",
    "data/sonidos/alquimia/paisano.flac",
+   "data/sonidos/alquimia/paja_comedero.flac",
    "data/sonidos/alquimia/pajaro.flac",
    "data/sonidos/alquimia/palada_mineral.flac",
    "data/sonidos/alquimia/panico.flac",
@@ -23873,6 +24557,7 @@
    "data/sonidos/alquimia/po_recuento.flac",
    "data/sonidos/alquimia/po_secreto.flac",
    "data/sonidos/alquimia/policia_perdida.flac",
+   "data/sonidos/alquimia/pollitos.flac",
    "data/sonidos/alquimia/portatil_abrir.flac",
    "data/sonidos/alquimia/portatil_arranque.flac",
    "data/sonidos/alquimia/portatil_bateria.flac",
@@ -23919,6 +24604,7 @@
    "data/sonidos/alquimia/radio_cambio.flac",
    "data/sonidos/alquimia/radio_pirata.flac",
    "data/sonidos/alquimia/radio_taller.flac",
+   "data/sonidos/alquimia/radiobaliza_mar.flac",
    "data/sonidos/alquimia/ralenti_sano.flac",
    "data/sonidos/alquimia/rampa_aviso.flac",
    "data/sonidos/alquimia/rampa_ferry.flac",
@@ -24033,6 +24719,11 @@
    "data/sonidos/alquimia/taller_cliente.flac",
    "data/sonidos/alquimia/taller_golpe.flac",
    "data/sonidos/alquimia/taller_listo.flac",
+   "data/sonidos/alquimia/tambor_grada.flac",
+   "data/sonidos/alquimia/tambor_guia.flac",
+   "data/sonidos/alquimia/tambor_redoble.flac",
+   "data/sonidos/alquimia/tambor_ronda.flac",
+   "data/sonidos/alquimia/tambor_turno.flac",
    "data/sonidos/alquimia/tarea_cancelada.flac",
    "data/sonidos/alquimia/tarea_desmarca.flac",
    "data/sonidos/alquimia/tarea_marca.flac",
@@ -24043,6 +24734,8 @@
    "data/sonidos/alquimia/telefono_taller.flac",
    "data/sonidos/alquimia/teletransporte.flac",
    "data/sonidos/alquimia/telon.flac",
+   "data/sonidos/alquimia/temblor.flac",
+   "data/sonidos/alquimia/temblor_aviso.flac",
    "data/sonidos/alquimia/temporada_fin.flac",
    "data/sonidos/alquimia/temporal_ola.flac",
    "data/sonidos/alquimia/tenis_bote.flac",
@@ -24112,6 +24805,8 @@
    "data/sonidos/alquimia/trato.flac",
    "data/sonidos/alquimia/tren.flac",
    "data/sonidos/alquimia/tren_cruza.flac",
+   "data/sonidos/alquimia/tren_pasa.flac",
+   "data/sonidos/alquimia/tren_ralenti.flac",
    "data/sonidos/alquimia/tren_silbato.flac",
    "data/sonidos/alquimia/truco_accion.flac",
    "data/sonidos/alquimia/truco_activar.flac",
@@ -24379,6 +25074,21 @@
   ],
   "novedades": [
    {
+    "version": 6,
+    "juego": "1.8.11",
+    "texto": "Sonidos nuevos o cambiados, al día con la versión 1.8.11 del juego.",
+    "textos": {
+     "es": "Sonidos nuevos o cambiados, al día con la versión 1.8.11 del juego.",
+     "de": "Neue oder geänderte Geräusche, auf dem Stand von Version 1.8.11 des Spiels.",
+     "en": "New or changed sounds, up to date with version 1.8.11 of the game.",
+     "pl": "Nowe albo zmienione dźwięki, zgodne z wersją gry 1.8.11.",
+     "pt": "Sons novos ou alterados, em dia com a versão 1.8.11 do jogo.",
+     "ru": "Новые или изменённые звуки под версию игры 1.8.11.",
+     "vi": "Âm thanh mới hoặc đã thay đổi, cập nhật theo phiên bản 1.8.11 của trò chơi.",
+     "zh": "新增或调整的音效，已与游戏1.8.11版本同步。"
+    }
+   },
+   {
     "version": 5,
     "juego": "1.8.10",
     "texto": "Sonidos nuevos o cambiados, al día con la versión 1.8.10 del juego.",
@@ -24453,12 +25163,27 @@
   ]
  },
  "mod-tierra_mansa": {
-  "version": 5,
-  "huella": "70088922b6d999df62925ea1a6d851c361c791f730ac36c389e4197785e134bb",
+  "version": 6,
+  "huella": "5f89cb988f28457568e21c65beb3305c344cdcacb5d0ea53d948719d1ae4b41d",
   "archivos": [
    "data/mods/tierra_mansa.pbm"
   ],
   "novedades": [
+   {
+    "version": 6,
+    "juego": "1.8.11",
+    "texto": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+    "textos": {
+     "es": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+     "de": "Änderungen am Mod, auf dem Stand von Version 1.8.11 des Spiels.",
+     "en": "Changes to the mod, up to date with version 1.8.11 of the game.",
+     "pl": "Zmiany w modzie, zgodne z wersją gry 1.8.11.",
+     "pt": "Mudanças no mod, em dia com a versão 1.8.11 do jogo.",
+     "ru": "Изменения в моде под версию игры 1.8.11.",
+     "vi": "Thay đổi trong bản mod, cập nhật theo phiên bản 1.8.11 của trò chơi.",
+     "zh": "模组更新日志，与游戏1.8.11版本同步。"
+    }
+   },
    {
     "version": 5,
     "juego": "1.8.10",
@@ -24534,8 +25259,8 @@
   ]
  },
  "idioma-de": {
-  "version": 2,
-  "huella": "16820ca643c55d09ba69d7c7ab964a5777ef6fc37308881c033b0e5e29341d65",
+  "version": 3,
+  "huella": "d2c9bc6b5326ec7ce013eaf5bd01178dd1e19def506b46d6696d69f0be8e872c",
   "archivos": [
    "data/idiomas/de/idioma.json",
    "data/idiomas/de/mando_teclas.json",
@@ -24548,6 +25273,21 @@
    "data/docs/teclas_de.html"
   ],
   "novedades": [
+   {
+    "version": 3,
+    "juego": "1.8.11",
+    "texto": "Textos nuevos y corregidos, al día con la versión 1.8.11 del juego, y sus guías puestas al día.",
+    "textos": {
+     "es": "Textos nuevos y corregidos, al día con la versión 1.8.11 del juego, y sus guías puestas al día.",
+     "de": "Neue und verbesserte Texte, auf dem Stand von Version 1.8.11 des Spiels, und aktualisierte Anleitungen.",
+     "en": "New and corrected texts, up to date with version 1.8.11 of the game, and its guides brought up to date.",
+     "pl": "Nowe i poprawione teksty, zgodne z wersją gry 1.8.11, oraz zaktualizowane poradniki.",
+     "pt": "Textos novos e corrigidos, em dia com a versão 1.8.11 do jogo, e os seus guias atualizados.",
+     "ru": "Новые и исправленные тексты под версию игры 1.8.11 и обновлённые справки.",
+     "vi": "Văn bản mới và đã sửa, cập nhật theo phiên bản 1.8.11 của trò chơi, cùng các tài liệu hướng dẫn được cập nhật.",
+     "zh": "新增及修订文本，已同步至游戏1.8.11版本，附带最新指南。"
+    }
+   },
    {
     "version": 2,
     "juego": "1.8.10",
@@ -27372,12 +28112,27 @@
   ]
  },
  "mod-nadie_salio_del_muelle": {
-  "version": 2,
-  "huella": "2f1bba30c5e2ff720a313799f4893b02eee58bae3a66d14bfbca98294d3dbce5",
+  "version": 3,
+  "huella": "9a9c356f1b78dae3979d959b44d56e9e24cef1df1991315fbfabd321483b31bb",
   "archivos": [
    "data/mods/nadie_salio_del_muelle.pbm"
   ],
   "novedades": [
+   {
+    "version": 3,
+    "juego": "1.8.11",
+    "texto": "1.4: se aclaran dieciséis momentos que el texto daba por hechos sin decirlos: qué se lleva uno del faro, los terceros que aparecían de la nada, quién deja la bolsa del espigón y quién manda a por ella, quién golpea a Nuria en el pesquero, cómo llegó el Bizco a la cárcel, cómo llega Tomás al muelle, qué es la Cofradía, por qué estaba Ledesma en la cárcel, qué lista es la del marinero, el nombre que promete el Bizco, cómo se llevaron a Nuria, la pena de Tomás, a dónde van las once personas y quién es el de la gabardina. El castigo con Los Cuervos de la misión 13 pasa de menos diez a menos treinta, que es donde la banda se lo toma en serio. 1.3: el armador pasa a llamarse Vilar, para no repetir el apellido de un personaje del juego. 1.2: en las seis misiones en las que te busca la policía, la búsqueda empieza unos segundos después de que se cierre el paso anterior, para que no se junten dos avisos. 1.1: las frases que se dirigen a ti están en neutro, para que se lean igual con un personaje masculino o femenino.",
+    "textos": {
+     "es": "1.4: se aclaran dieciséis momentos que el texto daba por hechos sin decirlos: qué se lleva uno del faro, los terceros que aparecían de la nada, quién deja la bolsa del espigón y quién manda a por ella, quién golpea a Nuria en el pesquero, cómo llegó el Bizco a la cárcel, cómo llega Tomás al muelle, qué es la Cofradía, por qué estaba Ledesma en la cárcel, qué lista es la del marinero, el nombre que promete el Bizco, cómo se llevaron a Nuria, la pena de Tomás, a dónde van las once personas y quién es el de la gabardina. El castigo con Los Cuervos de la misión 13 pasa de menos diez a menos treinta, que es donde la banda se lo toma en serio. 1.3: el armador pasa a llamarse Vilar, para no repetir el apellido de un personaje del juego. 1.2: en las seis misiones en las que te busca la policía, la búsqueda empieza unos segundos después de que se cierre el paso anterior, para que no se junten dos avisos. 1.1: las frases que se dirigen a ti están en neutro, para que se lean igual con un personaje masculino o femenino.",
+     "de": "1.4: Sechzehn Stellen werden geklärt, die der Text voraussetzte, ohne sie auszusprechen: was man vom Leuchtturm mitnimmt, die dritten Männer, die aus dem Nichts auftauchten, wer die Tasche an der Mole hinterlässt und wer sie holen lässt, wer Nuria auf dem Kutter schlägt, wie El Bizco ins Gefängnis kam, wie Tomás zum Kai kommt, was die Cofradía ist, warum Ledesma im Gefängnis war, welche Liste der Seemann meint, der Name, den El Bizco verspricht, wie Nuria verschleppt wurde, Tomás’ Strafe, wohin die elf Menschen gebracht werden und wer der Mann im Trenchcoat ist. Die Strafe bei Los Cuervos in Mission 13 steigt von minus zehn auf minus dreißig, denn erst ab da nimmt die Bande es ernst. 1.3: Der Reeder heißt jetzt Vilar, damit sich der Nachname einer Figur aus dem Spiel nicht wiederholt. 1.2: In den sechs Missionen, in denen dich die Polizei sucht, beginnt die Fahndung einige Sekunden nach dem Ende des vorherigen Schritts, damit nicht zwei Ansagen zusammenfallen. 1.1: Die Sätze, die sich an dich richten, sind neutral formuliert, damit sie bei einer männlichen wie bei einer weiblichen Figur gleich klingen.",
+     "en": "1.4: sixteen moments the text took for granted are now spelled out: what you take from the lighthouse, the extra men who appeared out of nowhere, who leaves the bag on the breakwater and who sends for it, who hits Nuria on the fishing boat, how El Bizco ended up in prison, how Tomás gets to the dock, what the Cofradía is, why Ledesma was at the prison, which list the sailor's is, the name El Bizco promises, how they took Nuria, Tomás's sentence, where the eleven people are going and who the man in the raincoat is. The punishment with Los Cuervos in mission 13 goes from minus ten to minus thirty, which is where the gang takes it seriously. 1.3: the shipowner is now called Vilar, so as not to repeat the surname of a character in the game. 1.2: in the six missions where the police are looking for you, the search starts a few seconds after the previous step is completed, so two warnings don't overlap. 1.1: the lines addressed to you are gender-neutral, so they read the same with a male or female character.",
+     "pl": "1.4: szesnaście momentów, które tekst uznawał za oczywiste, jest teraz powiedzianych: co zabiera się z latarni, dodatkowi ludzie, którzy pojawiali się znikąd, kto zostawia torbę na falochronie i kto po nią posyła, kto uderza Nurię na kutrze, jak El Bizco trafił do więzienia, jak Tomás dostaje się na nabrzeże, czym jest Cofradía, dlaczego Ledesma był w więzieniu, o jakiej liście mówi marynarz, jakie nazwisko obiecuje El Bizco, jak zabrano Nurię, wyrok Tomása, dokąd trafia jedenaście osób i kto to jest ten w prochowcu. Kara z Los Cuervos w misji 13 zmienia się z minus dziesięciu na minus trzydzieści, bo dopiero wtedy gang bierze to na poważnie. 1.3: armator nazywa się teraz Vilar, żeby nie powtarzać nazwiska postaci z gry. 1.2: w sześciu misjach, w których szuka cię policja, poszukiwania zaczynają się kilka sekund po zakończeniu poprzedniego kroku, żeby dwa ostrzeżenia się nie nakładały. 1.1: zdania skierowane do ciebie są w formie neutralnej, żeby czytały się tak samo przy postaci męskiej i żeńskiej.",
+     "pt": "1.4: dezesseis momentos que o texto dava por certos agora estão ditos: o que se leva do farol, os terceiros que apareciam do nada, quem deixa a bolsa no quebra-mar e quem manda buscá-la, quem bate na Nuria no barco de pesca, como o Bizco foi parar na prisão, como o Tomás chega ao cais, o que é a Cofradía, por que o Ledesma estava preso, que lista é a do marinheiro, o nome que o Bizco promete, como levaram a Nuria, a pena do Tomás, para onde vão as onze pessoas e quem é o de gabardine. O castigo com Los Cuervos da missão 13 passa de menos dez para menos trinta, que é onde a gangue leva a sério. 1.3: o armador passa a se chamar Vilar, para não repetir o sobrenome de um personagem do jogo. 1.2: nas seis missões em que a polícia te procura, a busca começa alguns segundos depois que o passo anterior termina, para que dois avisos não se juntem. 1.1: as frases dirigidas a você estão no neutro, para que se leiam igual com um personagem masculino ou feminino.",
+     "ru": "1.4: шестнадцать моментов, которые текст считал само собой разумеющимися, теперь названы: что забирают из маяка, третьи люди, появлявшиеся из ниоткуда, кто оставляет сумку на молу и кто посылает за ней, кто бьёт Нурию на рыболовном судне, как Косой попал в тюрьму, как Томас добирается до причала, что такое Кофрадия, почему Ледесма сидел в тюрьме, чей список у моряка, какое имя обещает Косой, как забрали Нурию, приговор Томаса, куда едут одиннадцать человек и кто этот человек в плаще. Наказание с «Воронами» в миссии 13 меняется с минус десяти на минус тридцать, потому что там банда воспринимает это всерьёз. 1.3: судовладелец теперь носит фамилию Вилар, чтобы не повторять фамилию персонажа игры. 1.2: в шести миссиях, где вас ищет полиция, поиск начинается через несколько секунд после закрытия предыдущего шага, чтобы два уведомления не накладывались. 1.1: фразы, обращённые к вам, написаны в нейтральном роде, чтобы одинаково читались и с мужским, и с женским персонажем.",
+     "vi": "1.4: mười sáu chỗ mà văn bản coi là đương nhiên giờ đã được nói rõ: lấy gì ở hải đăng, những kẻ thứ ba xuất hiện từ hư không, ai để lại cái túi trên đê chắn sóng và ai sai người đến lấy, ai đánh Nuria trên tàu cá, Bizco vào tù thế nào, Tomás ra tới cầu tàu thế nào, băng Cofradía là gì, vì sao Ledesma có mặt ở nhà tù, danh sách của người thủy thủ là danh sách nào, cái tên Bizco hứa, họ đã đưa Nuria đi thế nào, mức án của Tomás, mười một người đi đâu và kẻ mặc áo mưa là ai. Hình phạt với băng Quạ Đen ở nhiệm vụ 13 đổi từ âm mười thành âm ba mươi, vì đó mới là mức băng nhóm coi là nghiêm túc. 1.3: chủ tàu giờ mang họ Vilar, để không trùng họ với một nhân vật trong game. 1.2: trong sáu nhiệm vụ cảnh sát truy tìm bạn, cuộc truy tìm bắt đầu vài giây sau khi bước trước kết thúc, để hai thông báo không chồng lên nhau. 1.1: những câu nói với bạn đều ở dạng trung tính, để đọc giống nhau dù nhân vật là nam hay nữ.",
+     "zh": "1.4：把文本里当成理所当然的十六个地方讲清楚了：从灯塔里拿走的是什么，凭空出现的第三个人，谁把袋子留在防波堤上、谁派人去取，谁在渔船上打努里亚，斜眼龙是怎么进的监狱，托马斯怎么到码头，兄弟会是什么，莱德斯马为什么在监狱里，水手说的那张名单是哪张，斜眼龙答应的名字，他们怎么把努里亚带走，托马斯的刑期，那十一个人去哪儿，还有穿风衣的人是谁。第 13 关跟渡鸦帮的惩罚从负十改成负三十，因为那才是帮派会当真的程度。 1.3：船东改名叫维拉尔，免得跟游戏里另一个角色同姓。1.2：在警察追你的六个任务里，搜捕都在上一步完成几秒后才开始，好让两条提示不撞在一起。1.1：对你说的句子都用中性写法，不管主角是男是女都读得通。"
+    }
+   },
    {
     "version": 2,
     "juego": "1.8.10",
@@ -27411,12 +28166,27 @@
   ]
  },
  "mod-san_damian": {
-  "version": 2,
-  "huella": "65e7bd99dc09cbc5fb2785c072d9f075cc0b605a3009774c54f7256503cd9641",
+  "version": 3,
+  "huella": "16617455a9c93ee4eb33e538b13fe7b4447ff0a0ac71ee3e5374c5e9161dd190",
   "archivos": [
    "data/mods/san_damian.pbm"
   ],
   "novedades": [
+   {
+    "version": 3,
+    "juego": "1.8.11",
+    "texto": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+    "textos": {
+     "es": "Cambios en el mod, al día con la versión 1.8.11 del juego.",
+     "de": "Änderungen am Mod, auf dem Stand von Version 1.8.11 des Spiels.",
+     "en": "Changes to the mod, up to date with version 1.8.11 of the game.",
+     "pl": "Zmiany w modzie, zgodne z wersją gry 1.8.11.",
+     "pt": "Mudanças no mod, em dia com a versão 1.8.11 do jogo.",
+     "ru": "Изменения в моде под версию игры 1.8.11.",
+     "vi": "Thay đổi trong bản mod, cập nhật theo phiên bản 1.8.11 của trò chơi.",
+     "zh": "模组更新日志，与游戏1.8.11版本同步。"
+    }
+   },
    {
     "version": 2,
     "juego": "1.8.10",
