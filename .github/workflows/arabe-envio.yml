@@ -41,7 +41,7 @@ jobs:
       ORDEN: ${{ inputs.orden }}
       HAY_LLAVE: ${{ secrets.ARABE_ENVIO != '' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: arabe-envio
           path: envio
@@ -96,7 +96,7 @@ jobs:
             echo "modo=$MODO" >> "$GITHUB_OUTPUT"; echo "va=si" >> "$GITHUB_OUTPUT"
           fi
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         if: steps.que.outputs.va == 'si'
         with:
           repository: hxebolax/PuertoBravo
@@ -135,7 +135,7 @@ jobs:
           python3 envio/envio.py preparar original lote "$MODO" "$NUMERO"
           if [ -d extra ]; then cp -r extra lote/extra; fi
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: steps.preparar.outputs.hay == 'si'
         with:
           name: lote
@@ -176,14 +176,14 @@ jobs:
     outputs:
       parada: ${{ steps.comprobar.outputs.parada }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: arabe-envio
           path: envio
           persist-credentials: false
 
       # The code of the original project runs only in this job, which has no key and can write nothing
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           repository: hxebolax/PuertoBravo
           ref: ${{ needs.mirar.outputs.sha }}
@@ -195,7 +195,7 @@ jobs:
             /herramientas/i18n/
           sparse-checkout-cone-mode: false
 
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v7
         with:
           name: lote
           path: lote
@@ -214,13 +214,13 @@ jobs:
     outputs:
       parada: ${{ steps.abrir.outputs.parada }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: arabe-envio
           path: envio
           persist-credentials: false
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: arabe-base
           path: fork
@@ -228,7 +228,7 @@ jobs:
             /traduccion/ar/
           sparse-checkout-cone-mode: false
 
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v7
         with:
           name: lote
           path: lote
@@ -249,7 +249,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: arabe-envio
           path: envio
