@@ -250,7 +250,7 @@ def abrir(fork, salida, rama):
     git("add", "-A", HECHOS, cwd=fork)
     if git("status", "--porcelain", cwd=fork):
         git("-c", f"user.name={USUARIO}", "-c", f"user.email={USUARIO}@users.noreply.github.com", "commit", "-q", "-m",
-            f"Árabe: {info['titulo'].split(': ', 1)[-1]} ({info['textos']} textos)\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>", cwd=fork)
+            f"{info['titulo']} ({info['textos']} textos)\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>", cwd=fork)
     git("push", "-q", "origin", f"HEAD:refs/heads/{rama}", cwd=fork)
     base, _ = pedir(f"/repos/{ORIGINAL}")
     try:
