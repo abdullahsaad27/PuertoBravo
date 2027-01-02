@@ -150,6 +150,14 @@ class Decidir(Base):
         self.assertEqual(self.orden("decidir", "--pequenas")["modo"], "pequeno")           # the user's own word
         self.assertEqual(self.orden("decidir")["modo"], "pequeno")
 
+    def test_pequenas_sin_grande(self):
+        self.g.pr("traduccion-arabe-2", merged=True)
+        d = self.orden("decidir", "--pequenas")
+        self.assertEqual((d["modo"], d["rama"]), ("pequeno", "traduccion-arabe-3-1"))
+        self.assertEqual(self.orden("decidir")["modo"], "pequeno")
+        self.g.pr("traduccion-arabe-3-1", merged=True)
+        self.assertEqual(self.orden("decidir")["rama"], "traduccion-arabe-3-2")
+
     def test_pequenas_de_una_en_una(self):
         self.split()
         self.g.pr("traduccion-arabe-3-1")
@@ -203,8 +211,9 @@ class Lote(Base):
     def setUp(self):
         super().setUp()
         self.n = 23
-        envio_tam, envio.TAMANO = envio.TAMANO, 10
-        self.addCleanup(setattr, envio, "TAMANO", envio_tam)
+        for n in ("TAMANO", "PEQUENA"):
+            self.addCleanup(setattr, envio, n, getattr(envio, n))
+            setattr(envio, n, 10)
         ar = {f"Texto {i}": f"نص {i}" for i in range(self.n)}
         ar["Viejo"] = "قديم"
         json.dump(ar, open(os.path.join(self.aqui, "datos", "a.json"), "w"))

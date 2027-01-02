@@ -32,7 +32,8 @@ RAMA_ANTERIOR = "traduccion-arabe-2"              # batch 2, pull request 350: n
 RAMA_GRANDE = "traduccion-arabe-3"
 RAMA_PEQUENA = "traduccion-arabe-3-%d"
 RAMA_BASE = "arabe-base"                          # a commit of the original project that the fork already has
-TAMANO = 5000                                     # texts in each small batch, and in each file of the big one
+TAMANO = 5000                                     # texts in each file of the big batch
+PEQUENA = 1650                                    # texts in each small batch: the size the owner asked for in pull request 350
 HECHOS = "traduccion/ar/hechos"
 MALOS = {"failure", "timed_out", "startup_failure", "cancelled"}
 
@@ -109,11 +110,11 @@ def decidir(pequenas=False):
     if not p["merged_at"]:
         raise Parada(f"أُغلق الطلب {p['number']} دون دمج.")
     p = peticion(RAMA_GRANDE)
-    if p is None:
+    if p is None and not pequenas:
         return {"accion": "abrir", "modo": "grande", "rama": RAMA_GRANDE, "numero": 0, "motivo": "دُمجت الدفعة الثانية: حان وقت الدفعة الكبيرة."}
-    if p["state"] == "open":
+    if p and p["state"] == "open":
         return mirar_abierta(p)
-    if p["merged_at"]:
+    if p and p["merged_at"]:
         return {"accion": "nada", "fin": True, "motivo": f"دُمج الطلب {p['number']}: انتهى الإرسال كله."}
     if not pequenas and not (cerro(p["number"]) == DUENO and dijo_split(p["number"])):
         raise Parada(f"أُغلق الطلب {p['number']} دون دمج ودون كلمة split من {DUENO}.")
@@ -170,8 +171,8 @@ def preparar(original, salida, modo, numero):
         partes = [resto[i:i + TAMANO] for i in range(0, len(resto), TAMANO)]
         nombres = [f"lote_03_{i:02d}.json" for i in range(1, len(partes) + 1)]
     else:
-        partes, nombres = [resto[:TAMANO]], [f"lote_03_p{numero:02d}.json"]
-    total = numero - 1 + math.ceil(len(resto) / TAMANO) if modo == "pequeno" else 1
+        partes, nombres = [resto[:PEQUENA]], [f"lote_03_p{numero:02d}.json"]
+    total = numero - 1 + math.ceil(len(resto) / PEQUENA) if modo == "pequeno" else 1
     with open(os.path.join(AQUI, "textos", texto + ".md"), encoding="utf-8") as f:
         cuerpo = f.read()
     titulo, cuerpo = cuerpo.split("\n", 1)
