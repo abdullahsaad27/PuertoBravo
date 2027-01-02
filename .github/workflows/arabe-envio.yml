@@ -206,7 +206,7 @@ jobs:
 
   abrir:
     needs: [mirar, comprobar]
-    if: needs.mirar.outputs.prueba != 'si'
+    if: needs.mirar.outputs.prueba == 'si'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -237,9 +237,14 @@ jobs:
         id: abrir
         env:
           LECTURA: ${{ github.token }}
-          LLAVE: ${{ secrets.ARABE_ENVIO }}
-          RAMA: ${{ needs.mirar.outputs.rama }}
-        run: python3 envio/envio.py abrir fork lote "$RAMA"
+        run: |
+          cd envio
+          LLAVE=x python3 -c "
+          import envio
+          real = envio.pedir
+          envio.pedir = lambda ruta, llave=None, datos=None: ({'number': 0, 'html_url': datos['head'] + ' > ' + datos['base'] + ' | ' + datos['title']}, {}) if datos else real(ruta)
+          print(envio.abrir('../fork', '../lote', 'arabe-prueba'))"
+          git -C ../fork log --stat --oneline -1 | tail -3
 
   anotar:
     needs: [mirar, comprobar, abrir]
